@@ -51,7 +51,7 @@ Exemple : fichier `/etc/apache2/sites-enabled/default-ssl.conf`
 </IfModule>
 ```
 
-La même chose FreeBSD avec php-fpm et Nginx
+**Autre exemple, avec FreeBSD avec php-fpm et Nginx**
 
 On met à jour avant de commencer :   
 ```pkg update && pkg upgrade```
