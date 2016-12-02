@@ -1,0 +1,2 @@
+## Principe général
+Winlog est une application Web de monitoring des connexions Windows (ouverture/fermeture de sessions Windows) de machines inscrites dans un domaine Windows géré par Active Directory.  
