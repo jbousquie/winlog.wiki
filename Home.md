@@ -21,3 +21,8 @@ _(à venir ...)_
 [Vue en direct des accès à la black-list SquidGuard]()  
 [Blocage/déblocage des accès Web d'une salle]()
 
+## Utilisation
+[Monitoring live]()
+[Recherches]()
+[Statistiques]()
+
