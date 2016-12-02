@@ -51,5 +51,6 @@ Exemple : fichier `/etc/apache2/sites-enabled/default-ssl.conf`
         </VirtualHost>
 </IfModule>
 ```
+Le serveur doit avoir un accès au serveur Active Directory sur son port 389.
 
 ```
