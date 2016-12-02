@@ -90,5 +90,6 @@ Cette fonctionnalité est optionnelle.
 Elle requiert, si on souhaite l'activer, de disposer : 
 * d'un serveur Windows sur le domaine sur lequel on installera un Apache+PHP local pour le start/reboot/liste des processus des machines,
 * d'un serveur Squid/SquidGuard filtrant l'accès Web du parc, sur lequel on installera aussi un serveur Apache+PHP local pour le blocage de l'accès Web.
-On peut bien sûr choisir de ne déployer qu'une des deux fonctionnalités, ou même aucune.  
+
+On peut bien sûr choisir de ne déployer qu'une des deux fonctionnalités, ou même aucune.    
 Si on choisit l'une ou l'autre, ou les deux, il faudra donner des accès sur le port ad hoc de chacun des serveurs Web (celui sur le serveur Windows et celui sur le serveur Squid/SquidGuard) au serveur Winlog qui se comportera comme un client Web.  
