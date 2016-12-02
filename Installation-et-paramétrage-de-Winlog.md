@@ -1,3 +1,7 @@
+### Récupération de Winlog
+Télécharger l'archive https://github.com/jbousquie/winlog/archive/master.zip et la dézipper dans le répertoire de publication Web du serveur, exemple `/var/www/html`
+
+
 ### Installation de la base de données
 Note préalable : on utilise ici MySQL, mais n'importe quel autre SGBD peut être utilisé.   
 
