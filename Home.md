@@ -20,6 +20,8 @@ apt-get install php-ldap
 pear install http_request2
 ```
 ### Serveur Winlog
+
+#### Serveur Web
 Le serveur doit être réglé pour délivré du contenu encodé en UTF-8.  
 Exemple Apache : fichier `/etc/apache2/conf-enabled/charset.conf`
 ```
@@ -51,6 +53,13 @@ Exemple : fichier `/etc/apache2/sites-enabled/default-ssl.conf`
         </VirtualHost>
 </IfModule>
 ```
+#### Accès LDAP
 Le serveur doit avoir un accès au serveur Active Directory sur son port 389.
+#### Client Web (optionnel)
+Le serveur Winlog se comporte comme client Web pour le blocage de l'accès au Web ou pour le start/reboot des PC monitorés .  
+Cette fonctionnalité est optionnelle.  
+Elle requiert, si on souhaite l'activer, de disposer : 
+* d'un serveur Windows sur le domaine sur lequel on installera un Apache+PHP local pour le start/reboot/liste des processus des machines,
+* d'un serveur Squid/SquidGuard filtrant l'accès Web du parc, sur lequel on installera aussi un serveur Apache+PHP local pour le blocage de l'accès Web
 
-```
+
