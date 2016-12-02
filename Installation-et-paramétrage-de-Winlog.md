@@ -12,6 +12,9 @@ Dans MySQL, créez une base nommée `winlog` et un compte ayant tous les droits 
 
 ### Installation sous FreeBSD avec php-fpm et Nginx
 
+On met à jour avant de commencer
+`pkg update && pkg upgrade`
+
 Editer la configuration de nginx 
 `nano /usr/local/etc/nginx/site-enabled/winlog.igh.cnrs.fr.conf`
 
@@ -24,7 +27,6 @@ root   /usr/local/www/www4.igh.cnrs.fr;
 location / {
         index  index.php index.html index.htm;
         }
-
 location ~ \.php$ {
         include fastcgi_params;
         fastcgi_split_path_info ^(.+\.php)(/.*)$;
