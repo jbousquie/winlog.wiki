@@ -55,7 +55,8 @@ $ldap_port = 389;
 Mettre entre double-quotes le nom du serveur AD ou son adresse IP : `"mon.serveur.ad"` ou `"192.168.200.200"`.   
 Ce serveur doit impérativement être accessible sur le port 389 depuis le serveur Winlog, ce qui peut être testé par un simple `telnet mon.serveur.ad 389`.
 
-    * Compte ayant accès en lecture sur AD
+* Compte ayant accès en lecture sur AD
+
 ```
 $ldap_rdn = "CN=ldapview,CN=Users,DC=iut,DC=local";
 $ldap_passwd ="password";
@@ -63,7 +64,8 @@ $ldap_passwd ="password";
 Le canonical name, ou CN, ainsi que son mot de passe d'un compte ayant accès en lecture aux branches déclarées ci-dessous est saisi.  
 Dans cet exemple, le compte se nom `ldapview` et est rangé dans les `Users` du domaine `iut.local`.  
 
-    * Bases de recherche AD
+
+* Bases de recherche AD
 Deux types de recherche sont réalisés dans AD : la recherche des machines et la recherches des comptes utilisateurs.  
 ```
 $base_salles = "OU=Salles,DC=iut,DC=local";
