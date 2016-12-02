@@ -22,7 +22,7 @@ _(à venir ...)_
 [Blocage/déblocage des accès Web d'une salle]()
 
 ## Utilisation
-[Monitoring live]()
-[Recherches]()
-[Statistiques]()
+[Monitoring live]()   
+[Recherches]()   
+[Statistiques]()   
 
