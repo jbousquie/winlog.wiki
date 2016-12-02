@@ -1,6 +1,7 @@
 # Winlog
 
-**Pré-requis** **:**
+## Installation
+### Pré-requis :  
 Un serveur Web avec PHP et MySQL.  
 phpMyAdmin n'est pas requis mais peut être un plus pour faciliter l'administration de la base. 
 
