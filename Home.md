@@ -1,6 +1,7 @@
 # Winlog
 
 ## Installation
+[Pré-requis](https://github.com/jbousquie/winlog/wiki/Pr%C3%A9-requis)
 ### Pré-requis
 Un serveur Linux Web avec PHP et MySQL.  
 phpMyAdmin n'est pas requis mais peut être un plus pour faciliter l'administration de la base. 
