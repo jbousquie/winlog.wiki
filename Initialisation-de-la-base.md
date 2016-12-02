@@ -1,0 +1,1 @@
+L'étape d'initialisation consiste à procéder à une récupération initiale des listes de comptes utilisateurs, de machines et de salles (ou groupes de machines) depuis Active Directory.  
