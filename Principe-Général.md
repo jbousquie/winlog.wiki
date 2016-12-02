@@ -4,8 +4,8 @@ Winlog stocke dans une base de données les utilisateurs, les machines, les OU d
 
 
 Winlog comprend deux interfaces : 
-* la partie frontale (_front-end_) qui reçoit les requêtes des clients du parc de machines sur https://winlog/
-* l'interface d'administration qui permet le suivi des connexions accessible sur https://winlog/admin/
+* la partie frontale (_front-end_) qui reçoit les requêtes des clients du parc de machines sur `https://winlog/`
+* l'interface d'administration qui permet le suivi des connexions accessible sur `https://winlog/admin/`
 <br/>
 <br/>
 
