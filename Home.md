@@ -1,7 +1,7 @@
 # Winlog
 
 ## Installation
-### Pré-requis :  
+### Pré-requis
 Un serveur Linux Web avec PHP et MySQL.  
 phpMyAdmin n'est pas requis mais peut être un plus pour faciliter l'administration de la base. 
 
@@ -19,4 +19,13 @@ apt-get install php-ldap
 ```
 pear install http_request2
 ```
+### Serveur Web
+Le serveur doit être réglé pour délivré du contenu encodé en UTF-8.  
+Exemple Apache : fichier `/etc/apache2/conf-enabled/charset.conf`
+```
+AddDefaultCharset UTF-8
+```
 
+
+
+Le serveur Winlog doit être accessible sur son port 443 en `https` depuis tous les PC Windows du parc à monitorer.  
