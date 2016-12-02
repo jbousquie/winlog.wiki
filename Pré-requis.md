@@ -12,7 +12,7 @@ Librairies PHP requises :
 ```
 apt-get install php-ldap
 ```
-* php-http-request2 qui s'installe via pear
+* php-http-request2 qui s'installe via pear, pour le client Web optionnel _(cf bas de page)_
 ```
 pear install http_request2
 ```
