@@ -1,8 +1,8 @@
-### Récupération de Winlog
+## Récupération de Winlog
 Télécharger l'archive https://github.com/jbousquie/winlog/archive/master.zip et la dézipper dans le répertoire de publication Web du serveur, exemple `/var/www/html`
 
 
-### Installation de la base de données
+## Installation de la base de données
 Note préalable : on utilise ici MySQL, mais n'importe quel autre SGBD peut être utilisé.   
 
 Créer dans MySQL une base nommée `winlog` et un compte ayant tous les droits sur cette base. 
@@ -10,7 +10,7 @@ Créer dans MySQL une base nommée `winlog` et un compte ayant tous les droits s
 mysql -h host -u user -ppass winlog < winlog.sql
 ``` 
 
-### Paramétrage
+## Paramétrage
 Copier la fichier `admin/winlog_conf_admin.php.example` en `admin/winlog_conf_admin.php` et éditer ce dernier.  
 Hormis des paramètres externes (configuration CAS, par exemple), toute la configuration générale de Winlog se trouve dans cet unique fichier.  
 
@@ -44,7 +44,7 @@ $auth_mode = "CAS";
 ```
 Pour l'instant, seuls les modes `"simple"` et `"CAS"` sont implémentés. Choisir initialement le mode "simple" pour vérifier le fonctionnement de Winlog après installation.  
 
-* Paramètres de connexion à Active Directory : 
+#### Paramètres de connexion à Active Directory : 
 
     * Nom du serveur Active Directory
 ```
@@ -104,6 +104,51 @@ NOTE : le tableau `$ldap_personnes` contient une clé nommée `"type"`.
 Si `"type"` est `NULL`, les comptes récupérés de cette branche seront rangés dans Winlog dans des groupes nommés comme l'`OU` contenant chaque compte.  
 Si `"type"` a une valeur (string), les comptes récupérés seront rangés dans Winlog dans un groupe nommé comme la valeur de `"type"`.  
 
+* Tableau des exclusions
+On peut vouloir ne pas récupérer certaines `OU` des résultats des recherches sur les machines ou sur les compte précédents.  
+Dans ce cas, on déclare explicitement les noms des `OU` à exclure de chaque type de recherche : 
+```
+// Liste des OU (dn) à ne pas récupérer dans les tableaux précédents
+$OU_machines_exclusion = array( "TEST" );
+$OU_personnes_exclusion = array( "TEST" );
+```
+Laisser des tableaux vides si pas d'exclusion souhaitée : `array();`
 
+#### Paramètre de connexion à la base de données MySQL
+```
+// Paramètres MySQL
+$db_server = "p:localhost";         // "p:host" pour des connexions persistantes
+$db_dbname ="winlog";
+$db_user = "db_user";
+$db_passwd = "db_password";
+```
+Si la base est située sur un autre serveur, mettre le nom ou l'adresse IP du serveur dans `$db_server` et s'assurer que les droits d'accès dans la base sont bien donnés pour ce nom d'hôte.  
 
+### Paramètres de l'interface d'administration
+* Délai de rafraichissement du rendu des données : 
+```
+// Délai de rafraichissement en secondes
+$delay = 15;
+```
+15 secondes est un bon compromis entre la réactivité ("temps réel") et le nombre de requêtes sur la base.  
+Winlog peut néanmoins fonctionner avec des délais beaucoup plus rapides si nécessaire.  
+
+* Seuils de couleur pour la non-utilisation des machines : 
+```
+// Seuils de couleur, durée en jours sans connexion
+$j10 = 10;      // jaune :  au moins 10 jours sans connexion
+$j20 = 20;      // orange : au moins 20 jours sans connexion
+$j30 = 30;      // rouge : plus de 30 jours sans connexion
+```
+Les nombres de jours avant changement de couleurs sont modifiables. ex : `$j10 = 7;` pour 7 jours avant de passer en jaune.  
+
+* Liste des salles à ne pas afficher
+Une salle est en fait un groupe de machines.  
+Certaines groupes de machines, pourtant récupérés depuis AD mais non pertinents pour le suivi, peuvent ne pas être affichés. 
+Les noms saisis n'ont pas nécessairement besoin d'exister dans AD. On peut exclure d'office une salle "TEST" qu'elle existe ou pas dans AD.  
+```
+// Salles à ne pas afficher
+$salles_invisibles = array("STOCK","TEST", "SOUK"); // liste des salles à ne pas afficher
+```
+Laisser un tableau vide si aucune salle invisible : `$salles_invisibles = array();`
 
