@@ -100,7 +100,9 @@ $ldap_machines = array(
     array("base" => $base_salles_personnel, "filtre" => $filtre_salles, "attr" => $attr_salles)
 );
 ```
-
+NOTE : le tableau `$ldap_personnes` contient une clé nommée `"type"`.  
+Si `"type"` est `NULL`, les comptes récupérés de cette branche seront rangés dans Winlog dans des groupes nommés comme l'`OU` contenant chaque compte.  
+Si `"type"` a une valeur (string), les comptes récupérés seront rangés dans Winlog dans un groupe nommé comme la valeur de `"type"`.  
 
 
 
