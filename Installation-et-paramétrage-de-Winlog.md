@@ -66,6 +66,7 @@ Dans cet exemple, le compte se nom `ldapview` et est rangé dans les `Users` du 
 
 
 * Bases de recherche AD
+
 Deux types de recherche sont réalisés dans AD : la recherche des machines et la recherches des comptes utilisateurs.  
 ```
 $base_salles = "OU=Salles,DC=iut,DC=local";
@@ -79,4 +80,28 @@ Il est nécessaire d'avoir au moins une branche de recherche des comptes et une 
   
 Dans cet exemple, deux branches de recherche sont déclarées pour les machines `$base_salles` et `$base_salles_personnel`, les machines des personnels et des étudiants étant rangées dans des "salles" (_OU Salles_ ou _OU Salles Admin_).  
 Deux branches de recherche sont aussi déclarées pour les comptes : `$base_enseignants` et `$base_étudiants`.
+
+Ces variables ne sont pas requises en tant que telles. Elles ne servent qu'à rendre plus lisible la déclaration des tableaux de branches de recherche : 
+
+* `$ldap_personnes` : tableau des branches de recherche sur les comptes.
+* `$ldap_machines` : tableau des branches de recherche sur les machines.
+
+Exemple : 
+```
+    // tableaux de configuration requis : $ldap_personnes et $ldap_machines, utilisés par recup_salles.php
+$lib_personnel = "Enseignant";          // libellé par défaut
+$ldap_personnes = array(
+    array("base" => $base_enseignants, "filtre" => $filtre_enseignants, "attr" => $attr_enseignants, "type" => $lib_personnel),
+    array("base" => $base_etudiants,   "filtre" => $filtre_etudiants,   "attr" => $attr_etudiants,   "type" => NULL)
+);
+
+$ldap_machines = array(
+    array("base" => $base_salles, "filtre" => $filtre_salles, "attr" => $attr_salles),
+    array("base" => $base_salles_personnel, "filtre" => $filtre_salles, "attr" => $attr_salles)
+);
+```
+
+
+
+
 
