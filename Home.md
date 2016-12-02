@@ -8,10 +8,14 @@
 
 [Installation et paramétrage](https://github.com/jbousquie/winlog/wiki/Installation-et-param%C3%A9trage-de-Winlog)
 
+[Génération et déploiement des scripts clients]()
+
 ## Installation des fonctionnalités externes
 Winlog peut communiquer avec d'autres services externes afin d'augmenter le nombre de ses fonctionnalités par défaut.  
+Ces fonctionnalités sont optionnelles et ne concernent que le suivi en direct de l'activité du parc.  
 _(à venir ...)_   
 [Liste des processus sur une machine du parc]()  
 [Arrêt/reboot d'une machine du parc]()
 [Vue en direct des accès à la black-list SquidGuard]()  
 [Blocage/déblocage des accès Web d'une salle]()
+
