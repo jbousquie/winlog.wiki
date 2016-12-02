@@ -58,25 +58,20 @@ On met à jour avant de commencer :
 
 Editer la configuration de nginx   
 ```
-nano /usr/local/etc/nginx/site-enabled/winlog.igh.cnrs.fr.conf
+nano /usr/local/etc/nginx/site-enabled/winlog.mondomaine.fr.conf
 ```
 
 Coller la configuration :  
 ```
 server {
 listen 80;
-server_name www4.igh.cnrs.fr;
+server_name winlog.mondomaine.fr;
 index index.php index.html;
-root   /usr/local/www/www4.igh.cnrs.fr;
-location / {
-        index  index.php index.html index.htm;
-        }
 location ~ \.php$ {
-        include fastcgi_params;
-        fastcgi_split_path_info ^(.+\.php)(/.*)$;
-        fastcgi_pass   127.0.0.1:9000;
-        fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
-        }
+         fastcgi_pass   127.0.0.1:9000;
+         fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
+         }
+}
 }
 ```
 
