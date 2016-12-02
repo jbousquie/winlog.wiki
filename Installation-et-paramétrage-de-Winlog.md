@@ -16,13 +16,13 @@ mysql -h host -u user -ppass winlog < winlog.sql
 ### Installation sous FreeBSD avec php-fpm et Nginx
 
 On met à jour avant de commencer
-`pkg update && pkg upgrade`
+```pkg update && pkg upgrade```
 
 Editer la configuration de nginx 
-`nano /usr/local/etc/nginx/site-enabled/winlog.igh.cnrs.fr.conf`
+```nano /usr/local/etc/nginx/site-enabled/winlog.igh.cnrs.fr.conf```
 
 Coller la config
-`server {
+```server {
 listen 80;
 server_name www4.igh.cnrs.fr;
 index index.php index.html;
@@ -36,4 +36,4 @@ location ~ \.php$ {
         fastcgi_pass   127.0.0.1:9000;
         fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
         }
-}`
+}```
