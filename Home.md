@@ -2,8 +2,13 @@
 
 ## Installation
 ### Pré-requis :  
-Un serveur Web avec PHP et MySQL.  
+Un serveur Linux Web avec PHP et MySQL.  
 phpMyAdmin n'est pas requis mais peut être un plus pour faciliter l'administration de la base. 
+
+Exemple avec Apache sur une distribution Debian : 
+```
+apt-get install apache2 php5 mysql-server php-mysql php-pear php-ldap
+```
 
 Librairies PHP requises :   
 * php-ldap
