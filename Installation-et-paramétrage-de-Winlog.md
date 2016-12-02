@@ -12,8 +12,7 @@ Editer la configuration de nginx
 `nano /usr/local/etc/nginx/site-enabled/winlog.igh.cnrs.fr.conf`
 
 Coller la config
-`
-server {
+`server {
 listen 80;
 server_name www4.igh.cnrs.fr;
 index index.php index.html;
