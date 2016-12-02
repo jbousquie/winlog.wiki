@@ -50,6 +50,37 @@ Exemple : fichier `/etc/apache2/sites-enabled/default-ssl.conf`
         </VirtualHost>
 </IfModule>
 ```
+
+La même chose FreeBSD avec php-fpm et Nginx
+
+On met à jour avant de commencer :   
+```pkg update && pkg upgrade```
+
+Editer la configuration de nginx   
+```
+nano /usr/local/etc/nginx/site-enabled/winlog.igh.cnrs.fr.conf
+```
+
+Coller la configuration :  
+```
+server {
+listen 80;
+server_name www4.igh.cnrs.fr;
+index index.php index.html;
+root   /usr/local/www/www4.igh.cnrs.fr;
+location / {
+        index  index.php index.html index.htm;
+        }
+location ~ \.php$ {
+        include fastcgi_params;
+        fastcgi_split_path_info ^(.+\.php)(/.*)$;
+        fastcgi_pass   127.0.0.1:9000;
+        fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        }
+}
+```
+
+
 #### Accès LDAP
 Le serveur doit avoir un accès au serveur Active Directory sur son port 389.
 #### Client Web (optionnel)
