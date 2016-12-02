@@ -26,7 +26,9 @@ AddDefaultCharset UTF-8
 ```
 Le serveur Winlog doit être accessible directement (sans passer par un proxy intermédiaire) sur son port 443 en `https` depuis tous les PC Windows du parc à monitorer.  
 Le certificat peut être auto-signé.  
-Exemple : fichier `/etc/apache2/sites-enabled/default-ssl.conf`
+
+**Exemple avec Apache 2.4** **:**    
+fichier `/etc/apache2/sites-enabled/default-ssl.conf`
 ```
 <IfModule mod_ssl.c>
         <VirtualHost _default_:443>
@@ -75,7 +77,8 @@ location ~ \.php$ {
 }
 ```
 
-
+<br/>
+<br/>
 #### Accès LDAP
 Le serveur doit avoir un accès au serveur Active Directory sur son port 389.
 #### Client Web (optionnel)
