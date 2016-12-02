@@ -8,7 +8,7 @@
 
 [Installation et paramétrage](https://github.com/jbousquie/winlog/wiki/Installation-et-param%C3%A9trage-de-Winlog)
 
-[Génération et déploiement des scripts clients]()
+[Génération et déploiement des scripts clients](https://github.com/jbousquie/winlog/wiki/G%C3%A9n%C3%A9ration-et-d%C3%A9ploiement-des-scripts-clients)
 
 ## Installation des fonctionnalités externes
 Winlog peut communiquer avec d'autres services externes afin d'augmenter le nombre de ses fonctionnalités par défaut.  
