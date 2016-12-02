@@ -10,6 +10,7 @@ Winlog comprend deux interfaces :
 <br/>
 
 Le principe de fonctionnement est le suivant :  
+* Winlog récupère en une fois les informations sur les comptes, les machines et les OU (salles contenant les machines par exemple) depuis Active Directory. Cette opération peut être renouvelée à la demande dès que nécessaire.  
 * Des scripts vbs exécutables sur n'importe quelle version de Windows sont initialement générés par Winlog.
 * Ces scripts sont dès lors placés dans le gestionnaire de GPO de Active Directory pour être exécutés par les machines clientes du parc à l'ouverture de session, la fermeture de session ou arrêt du système.  
-* Quand ils sont exécutés sur une machine du parc, ces scripts émettent une requête https
+* Quand ils sont exécutés sur une machine du parc, ces scripts émettent une requête https vers le _front-end_ et Winlog met à jour la base de données en conséquence.
