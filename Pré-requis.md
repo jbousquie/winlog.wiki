@@ -81,6 +81,9 @@ location ~ \.php$ {
 <br/>
 #### Accès LDAP
 Le serveur doit avoir un accès au serveur Active Directory sur son port 389.
+
+<br/>
+<br/>
 #### Client Web (optionnel)
 Le serveur Winlog se comporte comme client Web pour le blocage de l'accès au Web ou pour le start/reboot des PC monitorés .  
 Cette fonctionnalité est optionnelle.  
