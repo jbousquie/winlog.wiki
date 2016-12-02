@@ -142,7 +142,8 @@ $j30 = 30;      // rouge : plus de 30 jours sans connexion
 ```
 Les nombres de jours avant changement de couleurs sont modifiables. ex : `$j10 = 7;` pour 7 jours avant de passer en jaune.  
 
-* Liste des salles à ne pas afficher
+* Liste des salles à ne pas afficher : 
+
 Une salle est en fait un groupe de machines.  
 Certaines groupes de machines, pourtant récupérés depuis AD mais non pertinents pour le suivi, peuvent ne pas être affichés. 
 Les noms saisis n'ont pas nécessairement besoin d'exister dans AD. On peut exclure d'office une salle "TEST" qu'elle existe ou pas dans AD.  
@@ -152,3 +153,37 @@ $salles_invisibles = array("STOCK","TEST", "SOUK"); // liste des salles à ne pa
 ```
 Laisser un tableau vide si aucune salle invisible : `$salles_invisibles = array();`
 
+* Déclaration des comptes administrateurs et superviseurs : 
+
+Les administrateurs ont accès à toutes les fonctionnalités alors que les superviseurs sont parfois restreints en lecture/vision uiquement, en particulier sur des fonctionnalités de chargement de la base ou de reboot des machines du parc.  
+```
+// Utilisateurs autorisés : les superviseurs peuvent tout voir, les administrateurs peuvent modifier
+$administrateurs = array("admin1", "admin2", "adminN");
+$superviseurs = array("user1", "user2", "userN");
+```
+Note : il existe un troisième profil de compte, les utilisateurs autorisés. Les utilisateurs autorisés appartiennent au groupe ayant pour valeur la variable `$lib_personnel`.  
+```
+$lib_personnel = "Enseignant";          // libellé par défaut  
+```
+Ces utilisateurs autorisés peuvent voir les connexions en cours depuis la salle où ils sont eux-même connectés.  
+Tous les autres utilisateurs n'ont aucun accès à l'interface d'administration de Winlog.  
+
+* Vue des connexions par défaut : les salles doivent-elles être "enroulées" ou "déroulées" par défaut
+```
+// Comportement par défaut des listes de connexions : enroulé/déroulé 
+// défaut : $deroule = true;
+$deroule = true;
+```
+
+* Message par défaut pour les utilisateurs autorisés non reconnus
+
+```
+// Messages
+// ma_salle_live.php : non connecté depuis une salle
+$msg_salle_live_non_autorise = "Vous n'&ecirc;tes actuellement pas authentifi&eacute; comme enseignant dans une salle informatique de l'IUT.<br/>";
+```
+Ce message ne concerne que l'affichage de l'URL `admin/ma_salle_live.php`
+
+* Autres paramètres 
+
+Tous les autres paramètres concernent les fonctionnalités "externes" de Winlog comme l'affichage de la liste des processus d'un PC, le reboot d'une machine ou le blocage Web d'une salle. Ils sont détaillés dans la documentation relative à ces fonctionnalités. 
