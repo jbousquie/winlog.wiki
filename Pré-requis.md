@@ -24,7 +24,7 @@ Exemple Apache : fichier `/etc/apache2/conf-enabled/charset.conf`
 ```
 AddDefaultCharset UTF-8
 ```
-Le serveur Winlog doit être accessible sur son port 443 en `https` depuis tous les PC Windows du parc à monitorer.  
+Le serveur Winlog doit être accessible directement (sans passer par un proxy intermédiaire) sur son port 443 en `https` depuis tous les PC Windows du parc à monitorer.  
 Le certificat peut être auto-signé.  
 Exemple : fichier `/etc/apache2/sites-enabled/default-ssl.conf`
 ```
