@@ -4,6 +4,7 @@ Si vous avez déployé dans votre organisation un filtrage des accès au Web ave
 
 Pour ceci, vous devez configurer SquidGuard afin qu'il redirige un accès filtré vers une page Web que nous nommerons dans cet exemple `interdit.php`.  
 Le fichier `interdit.php` peut être servi par n'importe quel serveur Web de votre système.  
+NOTE : Le serveur Winlog doit autoriser écouter aussi sur le port 80 pour que cela fonctionne avec tous les navigateurs.  
 
 La redirection vers `interdit.php` doit en outre passer en paramètres l'adresse IP qui a émis la requête filtrée _(ip_val)_, la source de la requête dans les ACL SquidGuard _(src_val)_, la destination (cible) dans les ACL SquidGuard _(tgt_val)_ et l'URL qui a tentée d'être accédée _(url_val)_ , sous la forme :  
 `interdit.php?ip=ip_val&src=src_val&tgt=tgt_val&url=url_val`
