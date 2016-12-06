@@ -1,6 +1,8 @@
 # Contrôle de l'accés au Web
 
-Si vous avez déployé dans votre organisation un filtrage des accès au Web avec Squid et SquidGuard, il vous est possible de contrôler l'accès de tous les PC d'une salle au Web avec Winlog.  
+Si vous avez déployé dans votre organisation un filtrage des accès au Web avec Squid et SquidGuard, il vous est possible de contrôler l'accès de tous les PC d'une salle au Web avec Winlog.   
+
+### Installation
 
 Pour ceci, il vous faut au préalable installer un serveur Web/PHP sur votre machine Squid/SquidGuard et autoriser le serveur Winlog a accéder en tant que client à ce serveur Web.  
 
@@ -66,5 +68,14 @@ $salle["Id_salle"] = "nom_fichier_salle_contenant_les_IP";
 ...
 ?>
 ```
+Dans le fichier de configuration de Winlog `winlog_admin_conf.php`, définissez les URL des scripts `bloque_salle.php`, `debloque_salle.php` et `salles_bloquees.php` : 
+```php
+// Blocage Web des salles :
+$url_bloque = "http://cache.iut-rodez.fr/salles/bloque_salle.php";
+$url_debloque = "http://cache.iut-rodez.fr/salles/debloque_salle.php";
+$url_salles_bloquees = "http://cache.iut-rodez.fr/salles/salles_bloquees.php";
+```
+<br/>
 
- 
+### Principe de fonctionnement
+Quand un utilisateur autorisé clique sur un lien _bloque_ ou _debloque_ dans Winlog, le serveur Winlog émet une requête http contenant le nom de la salle à bloquer/débloquer vers 
