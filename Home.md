@@ -22,7 +22,7 @@ _(en cours de rédaction ...)_
 _[Liste des processus sur une machine du parc]()_    
 _[Arrêt/reboot d'une machine du parc]()_  
 [Vue en direct des accès à la black-list SquidGuard](https://github.com/jbousquie/winlog/wiki/Acc%C3%A8s-black-list-de-SquidGuard)  
-_[Blocage/déblocage des accès Web d'une salle]()_  
+[Blocage/déblocage des accès Web d'une salle](https://github.com/jbousquie/winlog/wiki/Contr%C3%B4le-de-l'acc%C3%A8s-au-Web)  
 
 ## Utilisation
 [Monitoring live]()   
