@@ -14,4 +14,9 @@ etudiants {
 }
 ```
 
+La page `interdit.php` fait alors trois choses : 
+1 - elle récupère les valeurs des paramètres pour les transmettre à Winlog sur l'URL `http://winlog.iut.rdz/proxy/squid.php`
+2 - elle affiche un message de filtrage du Web à l'utilisateur
+3 - elle ajoute une iframe invisible dans la page, cette iframe se charge d'émettre la requête avec les paramètres vers Winlog.
+
 
