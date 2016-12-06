@@ -46,7 +46,8 @@ Pour l'instant, seuls les modes `"simple"` et `"CAS"` sont implémentés. Choisi
 
 #### Paramètres de connexion à Active Directory : 
 
-    * Nom du serveur Active Directory
+* Nom du serveur Active Directory
+
 ```php
 // Paramètres LDAP pour Active Directory
 $ldap_host = "ldap_hostname_or_ip";
