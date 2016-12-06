@@ -78,4 +78,9 @@ $url_salles_bloquees = "http://cache.iut-rodez.fr/salles/salles_bloquees.php";
 <br/>
 
 ### Principe de fonctionnement
-Quand un utilisateur autorisé clique sur un lien _bloque_ ou _debloque_ dans Winlog, le serveur Winlog émet une requête http contenant le nom de la salle à bloquer/débloquer vers 
+Quand un utilisateur autorisé clique sur un lien _bloque_ ou _debloque_ dans Winlog, le serveur Winlog émet une requête http contenant le nom de la salle à bloquer/débloquer vers l'URL `bloque.php` ou `debloque.php` correspondante sur le serveur Squid/Squidguard.  
+
+Le script `(de)bloque.php` récupère l'identifiant de la salle, puis le nom du fichier correspondant dans `salles.conf` et exécute le script shell `(de)bloque.sh` avec ce nom de fichier en paramètre.  
+
+Le script shell `(de)bloque.sh` copie (ou supprime) le fichier de liste d'adresse IP demandé du répertoire `salles` dans le répertoire de la base de filtre de SquidGuard `db/salles` et demande le rechargement de la configuration de Squid pour que la nouvelle base soit prise en compte.  
+Il met aussi à jour le répertoire `rep_salles` dans lequel Winlog vient régulièrement s'informer des noms des salles bloquées.  
