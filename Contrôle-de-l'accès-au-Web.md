@@ -48,7 +48,8 @@ acl {
 ```
 ceci, évidemment, indépendamment d'autres ACL de filtrage sur les destinations par exemple.
 
-Récupérez ensuite les fichiers `bloque_salle.php`, `bloque_salle.sh`, `debloque_salle.php`, `debloque_salle.sh`, `salles.conf`, `ferme.php` et `salles_bloquees.php` depuis https://github.com/jbousquie/winlog/tree/master/admin/scripts_distants/squid et déposez les dans votre répertoire de publication du serveur Web de Squid.   
+Récupérez ensuite les fichiers `bloque_salle.php`, `bloque_salle.sh`, `debloque_salle.php`, `debloque_salle.sh`, `salles.conf`, `ferme.php` et `salles_bloquees.php` depuis https://github.com/jbousquie/winlog/tree/master/admin/scripts_distants/squid .  
+Déposez les dans votre répertoire de publication du serveur Web de Squid, par exemple `/var/www/html`.  
 Déplacez les deux scripts en shell `bloque_salle.sh` et `debloque_salle.sh` dans `/usr/local/bin/` et rendez-les executables par `root`.  
 
  
