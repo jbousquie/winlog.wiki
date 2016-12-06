@@ -18,7 +18,7 @@
 ## Installation des fonctionnalités externes
 Winlog peut communiquer avec d'autres services externes afin d'augmenter le nombre de ses fonctionnalités par défaut.  
 Ces fonctionnalités sont optionnelles et ne concernent que le suivi en direct de l'activité du parc.  
-_(à venir ...)_   
+_(en cours de rédaction ...)_   
 [Liste des processus sur une machine du parc]()  
 [Arrêt/reboot d'une machine du parc]()
 [Vue en direct des accès à la black-list SquidGuard]()  
