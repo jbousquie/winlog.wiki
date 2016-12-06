@@ -1,3 +1,49 @@
 # Contrôle de l'accés au Web
 
-Si vous avez déployé dans votre organisation un filtrage des accès au Web avec Squid et SquidGuard, il vous est possible de suivre dans Winlog en temps réel qui est bloqué par SquidGuard
+Si vous avez déployé dans votre organisation un filtrage des accès au Web avec Squid et SquidGuard, il vous est possible de contrôler l'accès de tous les PC d'une salle au Web avec Winlog.  
+
+Pour ceci, il vous faut au préalable installer un serveur Web/PHP sur votre machine Squid/SquidGuard et autoriser le serveur Winlog a accéder en tant que client à ce serveur Web.  
+
+Ensuite, dans la configuration de SquidGuard, définissez des profils source `src` de liste d'adresses `iplist` en créant un fichier par salle, chacun contenant les adresses IP des machines de la salle concernée.  
+
+exemple conf Squidguard : chaque fichier d'adresse IP de salle est créé dans le répertoire `salles/`
+```
+# définition des profils
+src a102   { iplist   salles/a102 }
+src a103   { iplist   salles/a103 }
+src a200   { iplist   salles/a200 }
+src a201   { iplist   salles/a201 }
+src a203   { iplist   salles/a203 }
+src a205   { iplist   salles/a205 }
+src a206   { iplist   salles/a206 }
+src a300   { iplist   salles/a300 }
+src a304   { iplist   salles/a304 }
+src a306   { iplist   salles/a306 }
+src b501   { iplist   salles/b501 }
+```
+Puis définissez une ACL Squidguard par source : 
+```
+acl {
+        a102    { pass cache none
+                  redirect http://cache.iut-rodez.fr/warnings/ferme.php?ip=%a&src=%s&tgt=%t&url=%u }
+        a103    { pass none
+                  redirect http://cache.iut-rodez.fr/warnings/ferme.php?ip=%a&src=%s&tgt=%t&url=%u }
+        a200    { pass cache none
+                  redirect http://cache.iut-rodez.fr/warnings/ferme.php?ip=%a&src=%s&tgt=%t&url=%u }
+        a201    { pass cache none
+                  redirect http://cache.iut-rodez.fr/warnings/ferme.php?ip=%a&src=%s&tgt=%t&url=%u }
+        a203    { pass cache none
+                  redirect http://cache.iut-rodez.fr/warnings/ferme.php?ip=%a&src=%s&tgt=%t&url=%u }
+        a205    { pass cache none
+                  redirect http://cache.iut-rodez.fr/warnings/ferme.php?ip=%a&src=%s&tgt=%t&url=%u }
+        a206    { pass cache none
+                  redirect http://cache.iut-rodez.fr/warnings/ferme.php?ip=%a&src=%s&tgt=%t&url=%u }
+        a300    { pass cache none
+                  redirect http://cache.iut-rodez.fr/warnings/ferme.php?ip=%a&src=%s&tgt=%t&url=%u }
+        a304    { pass cache none
+                  redirect http://cache.iut-rodez.fr/warnings/ferme.php?ip=%a&src=%s&tgt=%t&url=%u }
+        b501    { pass cache none
+                  redirect http://cache.iut-rodez.fr/warnings/ferme.php?ip=%a&src=%s&tgt=%t&url=%u }
+}
+```
+ceci, évidemment, indépendamment d'autres ACL de filtrage sur les destinations par exemple.
