@@ -6,3 +6,7 @@ Trois fichiers VBScript peuvent être générés :
 * logon.vbs : ce script est exécuté à l'ouverture de la session Windows. Il crée une ligne de connexion dans la base Winlog.  
 * logout.vbs : ce script est exécuté à la fermeture de la session Windows. Il met à jour la ligne de connexion ouverte dans la base.  
 * matos.vbs : ce script est exécuté à l'arrêt du système. Il remonte des informations relative au système et au matériel du PC dans la base.  
+
+Pour générer chacun de ces scripts, cliquer simplement sur le lien ad hoc et enregistrer localement le fichier téléchargé depuis le navigateur.  
+Chaque script doit ensuite être placé à l'emplacement adéquat dans les GPO pour être exécuté au moment voulu.  
+
