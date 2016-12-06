@@ -8,10 +8,10 @@ La redirection vers `interdit.php` doit en outre passer en paramètres l'adresse
 
 Exemple de configuration d'un ACL de  SquidGuard : 
 ```
-    etudiants {
-               pass  derogations  !in-addr !adult !haine !manga !controle !hacking !jeu !tricheur !warez !telechargement !blog !audio-video !proxies !custom_iut any
-               redirect http://cache.iut-rodez.fr/warnings/interdit.php?ip=%a&src=%s&tgt=%t&url=%u
-        }
+etudiants {
+   pass  derogations  !in-addr !adult !haine !manga !controle !hacking !jeu !tricheur !warez !telechargement !blog !audio-video !proxies !custom_iut any
+   redirect http://cache.iut-rodez.fr/warnings/interdit.php?ip=%a&src=%s&tgt=%t&url=%u
+}
 ```
 
 
