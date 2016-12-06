@@ -12,5 +12,5 @@ Chaque script doit ensuite être placé à l'emplacement adéquat dans les GPO p
 
 Exemple avec Active Directory sous Windows Server 2008 R2 : 
 
-*logon.vbs* *:*    
+**logon.vbs** **:**    
 Dans l'outil de Gestion de Stratégie de Groupes, faire "modifier" sur "Domain Users", puis dans l'éditeur de gestion des stratégies, ouvrir "Configuration utilisateur/Stratégies/Paramètres Windows/Scripts/Ouverture de session" et ajouter logon.vbs à cet endroit.  
