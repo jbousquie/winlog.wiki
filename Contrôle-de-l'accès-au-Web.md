@@ -5,8 +5,9 @@ Si vous avez déployé dans votre organisation un filtrage des accès au Web ave
 Pour ceci, il vous faut au préalable installer un serveur Web/PHP sur votre machine Squid/SquidGuard et autoriser le serveur Winlog a accéder en tant que client à ce serveur Web.  
 
 Ensuite, dans la configuration de SquidGuard, définissez des profils source `src` de liste d'adresses `iplist` en créant un fichier par salle, chacun contenant les adresses IP des machines de la salle concernée.  
+Ajoutez un répertoire nommé `salles` sous la base de règles Squidguard. Exemple : `/var/lib/squidguard/db/salles/`  
 
-exemple conf Squidguard : chaque fichier d'adresse IP de salle est créé dans le répertoire `salles/`
+exemple conf Squidguard : chaque fichier d'adresse IP de salle est créé dans le répertoire `/var/lib/squidguard/salles/`
 ```
 # définition des profils
 src a102   { iplist   salles/a102 }
@@ -49,7 +50,8 @@ acl {
 ceci, évidemment, indépendamment d'autres ACL de filtrage sur les destinations par exemple.
 
 Récupérez ensuite les fichiers `bloque_salle.php`, `bloque_salle.sh`, `debloque_salle.php`, `debloque_salle.sh`, `salles.conf`, `ferme.php` et `salles_bloquees.php` depuis https://github.com/jbousquie/winlog/tree/master/admin/scripts_distants/squid .  
-Déposez les dans votre répertoire de publication du serveur Web de Squid, par exemple `/var/www/html`.  
+Déposez les dans votre répertoire de publication du serveur Web de Squid, par exemple `/var/www/`.  
+Créez un répertoire `/var/www/rep_salles/` accessible par Apache en lecture et par `root` en écriture. La liste des salles bloquées sera maintenue dans ce répertoire.   
 Déplacez les deux scripts en shell `bloque_salle.sh` et `debloque_salle.sh` dans `/usr/local/bin/` et rendez les executables par le compte `root`.  
 
 Modifiez le fichiers `salles.conf` en mettant vos identifiants de salles dans la clé du tableau et vos noms de fichiers de salles en valeurs du tableau :  
