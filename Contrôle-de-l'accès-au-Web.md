@@ -50,6 +50,19 @@ ceci, évidemment, indépendamment d'autres ACL de filtrage sur les destinations
 
 Récupérez ensuite les fichiers `bloque_salle.php`, `bloque_salle.sh`, `debloque_salle.php`, `debloque_salle.sh`, `salles.conf`, `ferme.php` et `salles_bloquees.php` depuis https://github.com/jbousquie/winlog/tree/master/admin/scripts_distants/squid .  
 Déposez les dans votre répertoire de publication du serveur Web de Squid, par exemple `/var/www/html`.  
-Déplacez les deux scripts en shell `bloque_salle.sh` et `debloque_salle.sh` dans `/usr/local/bin/` et rendez-les executables par `root`.  
+Déplacez les deux scripts en shell `bloque_salle.sh` et `debloque_salle.sh` dans `/usr/local/bin/` et rendez les executables par le compte `root`.  
+
+Modifiez le fichiers `salles.conf` en mettant vos identifiants de salles dans la clé du tableau et vos noms de fichiers de salles en valeurs du tableau :  
+```php
+<?php
+$salle["a102"] = "a102";
+$salle["a103"] = "a103";
+$salle["a104"] = "a104";
+$salle["a105"] = "a105";
+$salle["a200"] = "a200";
+$salle["Id_salle"] = "nom_fichier_salle_contenant_les_IP";
+...
+?>
+```
 
  
