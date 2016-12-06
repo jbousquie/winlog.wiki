@@ -26,7 +26,7 @@ Vous trouverez un exemple d'un fichier `interdit.php` dans le dépôt github sou
 
 La requête vers Winlog est émise par la section comprise entre les deux balises `<script> ... </script>` qu'il vous faudra copier dans votre page vous l'adaptez depuis la page fournie :  
 
-```
+```html
 <?php
 $url_winlog = "http://winlog.iut.rdz/proxy/squid.php"; // NE PAS METTRE https à cause de la SOP IE
 $ip = $_GET['ip'];
