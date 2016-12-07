@@ -4,7 +4,7 @@ Si vous avez déployé dans votre organisation un filtrage des accès au Web ave
 
 Pour ceci, vous devez configurer SquidGuard afin qu'il redirige un accès filtré vers une page Web que nous nommerons dans cet exemple `interdit.php`.  
 Le fichier `interdit.php` peut être servi par n'importe quel serveur Web de votre système. Il est nécessaire que ce serveur Web ait accès à Winlog sur le port 80, car il va se comporter comme un client http.  
-NOTE : Le serveur Winlog doit autoriser écouter aussi sur le port 80.  
+NOTE : Le serveur Winlog doit écouter aussi sur le port 80.  
 
 Vous devez installer sur ce serveur Web PHP et la librairie php-http-request2
 ```
