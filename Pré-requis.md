@@ -4,7 +4,7 @@ phpMyAdmin n'est pas requis mais peut être un plus pour faciliter l'administrat
 
 Exemple avec Apache 2.4.10 sur une distribution Debian : 
 ```
-apt-get install apache2 php5 mysql-server php-mysql php-pear
+apt-get install apache2 php mysql-server php-mysql php-pear
 ```
 
 Librairies PHP requises :   
