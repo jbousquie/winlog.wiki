@@ -32,7 +32,13 @@ La page `interdit.php` fait alors trois choses :
 
 Vous trouverez un exemple d'un fichier `interdit.php` dans le dépôt github sous le chemin `winlog/admin/scripts_distants/squid/interdit.php` : https://github.com/jbousquie/winlog/blob/master/admin/scripts_distants/squid/interdit.php
 
-La requête vers Winlog est émise par la fonction php `GetURL()` qu'il vous faudra copier dans votre page si vous l'adaptez depuis la page `interdit.php` fournie :  
+La requête vers Winlog est émise par la fonction php `GetURL()` qu'il vous faudra copier dans votre page si vous l'adaptez depuis la page `interdit.php` fournie.   
+N'oubliez pas d'affecter l'URL de votre propre serveur Winlog à la variable `$url_winlog`.  
+```php
+$url_winlog = "http://monserveur.winlog/proxy/squid.php";
+```
+<br/>
+Exemple : 
 
 ```php
 <?php
