@@ -1,1 +1,1 @@
-## Mode d'authentifications
+## Modes d'authentification
