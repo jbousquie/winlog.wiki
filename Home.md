@@ -18,13 +18,15 @@
 ## Installation des fonctionnalités externes
 Winlog peut communiquer avec d'autres services externes afin d'augmenter le nombre de ses fonctionnalités par défaut.  
 Ces fonctionnalités sont optionnelles et ne concernent que le suivi en direct de l'activité du parc.  
-_(en cours de rédaction ...)_   
+
 [Liste des processus sur une machine du parc](https://github.com/jbousquie/winlog/wiki/Liste-des-processus-d'une-machine-du-parc)    
 [Arrêt/reboot d'une machine du parc](https://github.com/jbousquie/winlog/wiki/Arr%C3%AAt---Reboot-d'une-machine-du-parc)   
 [Vue en direct des accès à la black-list SquidGuard](https://github.com/jbousquie/winlog/wiki/Acc%C3%A8s-black-list-de-SquidGuard)  
 [Blocage/déblocage des accès Web d'une salle](https://github.com/jbousquie/winlog/wiki/Contr%C3%B4le-de-l'acc%C3%A8s-au-Web)  
 
 ## Utilisation
+_(en cours de rédaction ...)_   
+
 [Monitoring live]()   
 [Recherches]()   
 [Statistiques]()   
