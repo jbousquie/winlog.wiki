@@ -28,6 +28,6 @@ Ces fonctionnalités sont optionnelles et ne concernent que le suivi en direct d
 _(en cours de rédaction ...)_   
 
 [Monitoring live](https://github.com/jbousquie/winlog/wiki/Suivi-des-connexions-en-cours)   
-[Recherches]()   
-[Statistiques]()   
+[Recherches](https://github.com/jbousquie/winlog/wiki/Recherches)   
+[Statistiques](https://github.com/jbousquie/winlog/wiki/Statistiques)   
 
