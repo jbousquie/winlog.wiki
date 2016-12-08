@@ -53,4 +53,10 @@ Déclarez ensuite le mode `CAS` dans le fichier de configuration `winlog_admin_c
 // mode d'authentification : "CAS", "simple", "LDAP"
 $auth_mode = "CAS";
 ```
-Éditez ensuite le fichier `libhome.php`
+Puis éditez le fichier `libhome.php` dans lequel vous déclarez la localisation (URL) du serveur CAS à utiliser, sans écrire le nom du protocole (_https_) : 
+```php
+// Variables
+$cas_server = 'cas.iut-rodez.fr';
+$cas_path = '/cas';
+$cas_port = 443;
+```
