@@ -1,5 +1,6 @@
 ## Liste des processus d'une machine
 
+### Serveur Web
 Afin de pouvoir afficher les processus en cours d'une machine du parc, Winlog doit interroger un serveur Windows dans le domaine AD.  
 Sur ce serveur Windows, un serveur Web + PHP (ex : Apache 2.2) est installé.  
 
@@ -9,6 +10,10 @@ _https://github.com/jbousquie/winlog/tree/master/admin/scripts_distants/windows_
 * `code.php`
 * `lib.php`
 * `teask.php`
+
+Réglez vos ACL réseau afin de permettre au serveur Winlog d'accéder sur le port d'écoute http de ce serveur Windows.  
+Exemple : Apache peut écouter le port 81 si un serveur IIS tourne déjà sur le serveur Windows pour d'autres usages.  
+
 
 ### Chiffrement du mot de passe
 Pour obtenir la liste des tâches d'une machine, la commande système utilisée nommée `tasklist` nécessite de passer en paramètre un compte Administrateur du domaine, ainsi que son mot de passe.  
