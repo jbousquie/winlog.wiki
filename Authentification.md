@@ -61,8 +61,15 @@ $cas_server = 'cas.iut-rodez.fr';
 $cas_path = '/cas';
 $cas_port = 443;
 ```
-Note : si le fichier `CAS.php` n'est pas installé dans le répertoire courant, pensez à changer le chemin dans le `include()`
+**Note** : si le fichier `CAS.php` n'est pas installé dans le répertoire courant, pensez à changer le chemin dans le `include()` vers l'emplacement effectif de la librairie `CAS.php`
 ```php
 // import phpCAS lib
 include_once('/path/to/CAS.php');
 ```
+N'oubliez pas de déclarer au moins un compte CAS comme administrateur pour pouvoir accéder à l'interface d'administration.   
+Dans le fichier `winlod_admin_conf.php` : 
+```php
+// Utilisateurs autorisés : les superviseurs peuvent tout voir, les administrateurs peuvent modifier
+$administrateurs = array("CAS_user1");
+```
+
