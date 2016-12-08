@@ -4,8 +4,30 @@ Afin de pouvoir afficher les processus en cours d'une machine du parc, Winlog do
 Sur ce serveur Windows, un serveur Web + PHP (ex : Apache 2.2) est installé.  
 
 On déploie alors les scripts suivants du répertoire `admin/scripts_distants/windows_server` dans le répertoire de publication du serveur Web (ex : htdocs sur Apache) sur le serveur Windows :  
+_https://github.com/jbousquie/winlog/tree/master/admin/scripts_distants/windows_server_
 
 * `code.php`
 * `lib.php`
 * `teask.php`
+
+### Chiffrement du mot de passe
+Pour obtenir la liste des tâches d'une machine, la commande système utilisée nommée `tasklist` nécessite de passer en paramètre un compte Administrateur du domaine, ainsi que son mot de passe.  
+Aussi pour ne pas stocker le mot de passe Administrateur du domaine en clair, nous commençons par le chiffrer.  
+Pour ceci, éditez le fichier `code.php` et choisissez une valeur de clé de chiffrement (une chaîne de caractère), puis saisissez (temporairement) la valeur du mot de passe Administrateur dans la variable `$MonTexte` :  
+
+```php
+$Cle = "maSuperCle";
+$MonTexte = "mot de passe admin";
+```
+Puis accédez une fois sur ce serveur depuis un navigateur local au script code.php : http://127.0.0.1/code.php   
+Copiez la valeur du texte crypté.  
+Éditez le fichier `lib.php` et copiez la valeur du texte crypté dans la variable `$mdp` ainsi que la valeur de la clé que vous avez choisie dans la variable `$cle`.  
+
+```php
+// Variables
+// =========
+$cle = "maSuperCle";
+$mdp = "Am7KM1GFSHgUdgsdZ1hhjGBMMgqsfstQTVUYA==";
+```
+Éditez à nouveau `code.php` et supprimez la valeur du mot de passe Administrateur de la variable `$MonTexte`.  
 
