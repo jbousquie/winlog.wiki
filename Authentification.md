@@ -46,7 +46,8 @@ Pour que le mode `CAS` fonctionne, il est impératif d'installer au préalable l
 ```
 pear install  https://developer.jasig.org/cas-clients/php/current.tgz
 ```
-référence : https://wiki.jasig.org/display/casc/phpcas+installation+guide   
+référence : https://wiki.jasig.org/display/casc/phpcas+installation+guide  
+note : https://wiki.jasig.org/display/CASC/phpCAS+requirements   
 
 Déclarez ensuite le mode `CAS` dans le fichier de configuration `winlog_admin_conf.php` :  
 ```php
@@ -59,4 +60,9 @@ Puis éditez le fichier `libhome.php` dans lequel vous déclarez la localisation
 $cas_server = 'cas.iut-rodez.fr';
 $cas_path = '/cas';
 $cas_port = 443;
+```
+Note : si le fichier `CAS.php` n'est pas installé dans le répertoire courant, pensez à changer le chemin dans le `include()`
+```php
+// import phpCAS lib
+include_once('/path/to/CAS.php');
 ```
