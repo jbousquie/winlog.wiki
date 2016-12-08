@@ -72,4 +72,7 @@ Dans le fichier `winlod_admin_conf.php` :
 // Utilisateurs autorisés : les superviseurs peuvent tout voir, les administrateurs peuvent modifier
 $administrateurs = array("CAS_user1");
 ```
+<br/>
+### Mode LDAP
+L'authentification LDAP est à venir dans Winlog, pas encore implémentée.  
 
