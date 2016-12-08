@@ -13,7 +13,7 @@ Dans le fichier de configuration générale `winlog_admin_config.php`, choisisse
 $auth_mode = "CAS";
 ```
 
-
+<br/>
 ### Mode simple
 L'authentification `simple` est un système de paires compte/password stockées dans un fichier.  
 Ce mécanisme ne devrait pas être utilisé en production. Il est néanmoins utile pour faire tous les réglages et la configuration lors de l'installation de Winlog.  
@@ -38,3 +38,7 @@ Dans le fichier `winlod_admin_conf.php` :
 // Utilisateurs autorisés : les superviseurs peuvent tout voir, les administrateurs peuvent modifier
 $administrateurs = array("user1");
 ```
+<br/>
+
+## Mode CAS
+Winlog est une application CASsifiée.  
