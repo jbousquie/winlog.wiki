@@ -42,3 +42,15 @@ $administrateurs = array("user1");
 
 ## Mode CAS
 Winlog est une application CASsifiée.  
+Pour que le mode `CAS` fonctionne, il est impératif d'installer au préalable la librairie `php-cas-client`
+```
+pear install  https://developer.jasig.org/cas-clients/php/current.tgz
+```
+référence : https://wiki.jasig.org/display/casc/phpcas+installation+guide   
+
+Déclarez ensuite le mode `CAS` dans le fichier de configuration `winlog_admin_conf.php` :  
+```php
+// mode d'authentification : "CAS", "simple", "LDAP"
+$auth_mode = "CAS";
+```
+Éditez ensuite le fichier `libhome.php`
