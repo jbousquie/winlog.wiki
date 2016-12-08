@@ -1,4 +1,4 @@
-### Pré-requis
+## Platerforme et pré-requis
 Un serveur Linux Web avec PHP et MySQL.  
 phpMyAdmin n'est pas requis mais peut être un plus pour faciliter l'administration de la base. 
 
