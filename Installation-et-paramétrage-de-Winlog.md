@@ -104,6 +104,18 @@ $ldap_machines = array(
 NOTE : le tableau `$ldap_personnes` contient une clé nommée `"type"`.  
 Si `"type"` est `NULL`, les comptes récupérés de cette branche seront rangés dans Winlog dans des groupes nommés comme l'`OU` contenant chaque compte.  
 Si `"type"` a une valeur (string), les comptes récupérés seront rangés dans Winlog dans un groupe nommé comme la valeur de `"type"`.  
+NOTE 2 : Si on n'a qu'une seule branche de recherche, on ne met qu'un seul `array` dans le tableau général :  
+```php
+// une seule branche machines
+$ldap_machines = array( 
+    array("base" => $base_salles, "filtre" => $filtre_salles, "attr" => $attr_salles) 
+);
+// une seule branche personnes
+$ldap_personnes = array( 
+    array("base" => $base_enseignants, "filtre" => $filtre_enseignants, "attr" => $attr_enseignants, "type" => $lib_personnel) 
+);
+```
+
 
 * Tableau des exclusions
 On peut vouloir ne pas récupérer certaines `OU` des résultats des recherches sur les machines ou sur les compte précédents.  
@@ -161,6 +173,8 @@ Les administrateurs ont accès à toutes les fonctionnalités alors que les supe
 // Utilisateurs autorisés : les superviseurs peuvent tout voir, les administrateurs peuvent modifier
 $administrateurs = array("admin1", "admin2", "adminN");
 $superviseurs = array("user1", "user2", "userN");
+// exemple si un seul utilisateur :
+$administrateurs = array("adminUnique");
 ```
 Note : il existe un troisième profil de compte, les utilisateurs autorisés. Les utilisateurs autorisés appartiennent au groupe ayant pour valeur la variable `$lib_personnel`.  
 ```php
