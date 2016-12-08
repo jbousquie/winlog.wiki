@@ -29,5 +29,11 @@ Copiez la valeur du texte crypté.
 $cle = "maSuperCle";
 $mdp = "Am7KM1GFSHgUdgsdZ1hhjGBMMgqsfstQTVUYA==";
 ```
-Éditez à nouveau `code.php` et supprimez la valeur du mot de passe Administrateur de la variable `$MonTexte`.  
+Éditez à nouveau `code.php` et supprimez la valeur du mot de passe Administrateur de la variable `$MonTexte` afin de ne pas le laisser écrit en clair dans ce fichier.   
+
+Enfin, éditez les fichier `task.php` et saissisez dans la variable `$domaine`, le nom de votre domaine AD : 
+```php
+$domaine = "IUT";
+
+```
 
