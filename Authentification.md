@@ -14,11 +14,27 @@ $auth_mode = "CAS";
 ```
 
 
-### simple
+### Mode simple
 L'authentification `simple` est un système de paires compte/password stockées dans un fichier.  
 Ce mécanisme ne devrait pas être utilisé en production. Il est néanmoins utile pour faire tous les réglages et la configuration lors de l'installation de Winlog.  
+
+Pour activer ce mode, déclarez la valeur `"simple"` dans le fichier de configuration. 
 ```php
 // mode d'authentification : "CAS", "simple", "LDAP"
 $auth_mode = "simple";
 ```
-
+Puis renommez le fichier `password.example.php` en `password.php` et éditez ce dernier.  
+Déclarez ensuite manuellement chaque compte comme clé du tableau php `$passwords` et chaque mot de passe associé comme valeur de l'élément du tableau.  
+```php
+$passwords = array();
+$passwords['user1'] = "password1";
+$passwords['user2'] = "password2";
+// etc...
+```
+Dès que le mode `simple` est activé, Winlog se charge de présenter un formulaire d'authentification avant d'accéder à l'interface d'administration.  
+N'oubliez pas de déclarer au moins un des comptes comme administrateur pour accéder à l'interface d'administration.  
+Dans le fichier `winlod_admin_conf.php` : 
+```php
+// Utilisateurs autorisés : les superviseurs peuvent tout voir, les administrateurs peuvent modifier
+$administrateurs = array("user1");
+```
