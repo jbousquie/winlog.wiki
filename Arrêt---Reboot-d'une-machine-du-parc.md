@@ -17,3 +17,10 @@ Exemple : Apache peut écouter le port 81 si un serveur IIS tourne déjà sur le
 Le script `stop.php` attend deux paramètres : l'action à accomplir (arrêt ou reboot) et le nom de la machine cible.  
 Il exécute la commande système `shutdown` : https://technet.microsoft.com/fr-fr/library/cc732503(v=ws.10).aspx  
 
+### Configuration Winlog
+_(sur le serveur Winlog)_   
+ 
+Éditez le fichier de configuration générale `winlog_admin_conf.php` et déclarez dans la variable `$url_stop` l'URL du script `stop.php` sur le serveur Windows :  
+```php
+$url_stop = "http://ServeurWindows:81/stop.php";
+```
