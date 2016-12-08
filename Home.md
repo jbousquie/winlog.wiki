@@ -8,7 +8,7 @@
 
 [Installation et paramétrage de l'application Winlog](https://github.com/jbousquie/winlog/wiki/Installation-et-param%C3%A9trage-de-Winlog)
 
-[Modes d'authentification]()  
+[Modes d'authentification](https://github.com/jbousquie/winlog/wiki/Authentification)  
 
 [Initialisation](https://github.com/jbousquie/winlog/wiki/Initialisation-de-la-base)
 
