@@ -1,0 +1,1 @@
+# Arrêt ou reboot d'une machine du parc
