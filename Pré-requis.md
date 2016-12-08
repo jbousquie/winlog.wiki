@@ -26,6 +26,8 @@ AddDefaultCharset UTF-8
 ```
 Le serveur Winlog doit être accessible directement (sans passer par un proxy intermédiaire) sur son port 443 en `https` depuis tous les PC Windows du parc à monitorer.  
 Le certificat peut être auto-signé.  
+**Note importante** : Votre serveur Web peut avoir par défaut des versions des librairies SSL/TLS bien plus récentes que celles des anciens Windows (Windows XP, Vista) si vous devez encore en monitorer. Il vous faudra alors le choix soit d'installer les anciennes versions de SSL sur votre serveur Web, soit de ne pas chiffrer le trafic entre les PC et Winlog (non recommandé).  
+
 
 **Exemple avec Apache 2.4** **:**    
 fichier `/etc/apache2/sites-enabled/default-ssl.conf`
