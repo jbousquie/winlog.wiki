@@ -23,7 +23,7 @@ La vue de chaque salle peut être enroulée ou déroulée individuellement en cl
 Une information sur le nombre de connexions en cours, sur le nombre de machines récupérées dans la salle depuis Active Directory (mais pas le nombre déclaré éventuellement dans le plan) et sur le taux d'usage est affiché à droite du nom de la salle.  
 Un carré avec le code couleur du seuil de la plus ancienne connexion est ensuite visible.  
 Exemple : jaune signifie qu'une machine au moins de cette salle n'a pas été utilisée depuis au moins 10 jours.  
-Si vous avez les droits requis, un lien _(bloque)_ ou _(débloque)_ est affiché à droite du carré de couleur et vous permet en un clic de bloquer/débloquer les accès Web de l'ensemble de la salle.  
+Si vous avez les droits requis, un lien _(bloque)_ ou _(débloque)_ est affiché à droite du carré de couleur et vous permet en un clic de [bloquer/débloquer les accès Web](https://github.com/jbousquie/winlog/wiki/Contr%C3%B4le-de-l'acc%C3%A8s-au-Web) de l'ensemble de la salle.  
 Si vous n'avez pas les droits, l'état de l'accès Web de la salle est simplement affiché : accès autorisé ou bloqué. 
 
 Si un fichier de plan de la salle existe, alors le nom de la salle devient un lien vers l'affichage du [plan de cette salle](https://github.com/jbousquie/winlog/wiki/Formulaire-SALLE).  
