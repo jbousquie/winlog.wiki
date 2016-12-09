@@ -26,11 +26,10 @@ Ces fonctionnalités sont optionnelles et ne concernent que le suivi en direct d
 [Blocage/déblocage des accès Web d'une salle](https://github.com/jbousquie/winlog/wiki/Contr%C3%B4le-de-l'acc%C3%A8s-au-Web)  
 
 ## Utilisation
-_(en cours de rédaction ...)_   
 
 [Monitoring live](https://github.com/jbousquie/winlog/wiki/Suivi-des-connexions-en-cours)   
 [Formulaire SALLE](https://github.com/jbousquie/winlog/wiki/Formulaire-SALLE)   
 [Formulaire MACHINE](https://github.com/jbousquie/winlog/wiki/Formulaire-MACHINE)   
 [Recherches](https://github.com/jbousquie/winlog/wiki/Recherches)   
-[Statistiques](https://github.com/jbousquie/winlog/wiki/Statistiques)   
+-[Statistiques](https://github.com/jbousquie/winlog/wiki/Statistiques)  (à venir ...)_ 
 
