@@ -1,5 +1,7 @@
 # Arrêt ou reboot d'une machine du parc
 
+![arrêt/reboot PC](http://jerome.bousquie.fr/winlog/images/MachineEnCours.png)
+
 ### Serveur Web
 _(sur le serveur Windows)_   
 
