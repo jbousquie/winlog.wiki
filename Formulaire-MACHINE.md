@@ -10,7 +10,7 @@ Par ailleurs, le nom de chaque processus est un lien vers une recherche Google q
 La liste des processus en cours est actualisée automatiquement tant que le formulaire MACHINE est ouvert à la fréquence de trois fois le délai réglé dans `winlog_admin_conf.php` pour ne pas saturer la machine distante de requêtes (ex : si délai winlog vaut 15 s, alors la liste des processus sera actualisée toutes les 45 s).  
 
 Si vous disposez des droits requis, deux boutons s'affichent au dessus de la liste des processus, permettant d'[éteindre ou de redémarrer](https://github.com/jbousquie/winlog/wiki/Arr%C3%AAt---Reboot-d'une-machine-du-parc) la machine distante.  
-Nul besoin d'attendre le résultat de cette commande (qui peut être long) si vous cliquez sur l'un de ces boutons, vous pouvez immédiatement fermer l'onglet en cliquant sur le symbole `[X]` à côté du nom de la machine en titre.  
+Nul besoin d'attendre le résultat de cette commande (qui peut être long) si vous cliquez sur l'un de ces boutons :  vous pouvez immédiatement fermer l'onglet en cliquant sur le symbole `[X]` à côté du nom de la machine en titre.  
 
 Le titre de la page est le nom de la machine suivi de sa salle d'appartenance entre parenthèse.  
 
