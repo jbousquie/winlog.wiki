@@ -1,0 +1,1 @@
+## Paramétrage des plans des salles
