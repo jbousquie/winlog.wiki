@@ -69,3 +69,22 @@ $ligne_coord["A102"][1] = array(100, 70);
 $ligne_machines["A102"][1] = array('A102Z1','A102C1','A102C2','A102C3','A102C4','A102C5','A102C6');
 $shift["A102"][1] = 20;
 ```
+
+Comme aucun impératif d'orientation des plans n'existe, vous pouvez avoir des salles avec des représentations différentes (rectangles allongés dans la largeur ou la longueur de l'écran, vue depuis les couloirs, vue vers le Nord, etc).  
+Il est donc souvent pratique afin de comprendre en un coup d'oeil comment est orientée la salle sur le plan d'y placer la localisation de la ou des portes d'accès à la salle.  
+Les portes sont définies une à une (pas par rangée) et possédent simplement une orientation et un jeu de coordonnées (x, y) depuis l'origine.  
+On peut placer autant de porte qu'on souhaite dans un plan, en indexant chacune d'elle par un nombre entier.   
+
+* `$orien_porte["nomSalle"][index]` : orientation de la porte `"H"` ou `"V"`
+* `$porte_coord["nomSalle"][index] = array(x, y);` où (x, y) sont les coordonnées de la porte depuis l'origine.
+
+Exemple commenté : 
+```php
+// porte 1, Horizontale, située à (100, 500) de l'origine
+$orien_porte["A102"][0]="H";
+$porte_coord["A102"][0]=array(100,500);
+
+// porte 2, Verticale, située à (800, 500) de l'origine
+$orien_porte["A102"][1]="V";
+$porte_coord["A102"][1]=array(800,500);
+```
