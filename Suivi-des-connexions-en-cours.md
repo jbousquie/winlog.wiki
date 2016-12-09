@@ -36,4 +36,5 @@ Sous le nom d'une salle, sont listées les connexions en cours, ordonnées par n
 Sont affichés en ligne : le nom de la machine, l'heure de connexion, l'adresse IP de la machine, le compte utilisateur utilisé, le prénom et le nom de l'utilisateur et son groupe d'appartenance.  
 Les lignes de connexions des utilisateurs appartenant au groupe défini par la variable `$lib_personnel` dans le fichier de configuration sont affichées en gras. Ceci permet de repérer en un coup d'oeil par exemple les enseignants des étudiants dans une salles.  
 
-Le nom de chaque machine est un lien vers la fiche de la machine.  
+Le nom de chaque machine est un lien vers le formulaire de la machine qui permet de consulter des informations collectées automatiquement par Winlog sur elle : OS, adresse IP ou MAC, marque, modèle, etc.
+Cet écran permet aussi de voir l'ensemble des processus en cours sur la machine et, pour les personnes autorisées, d'éteindre ou de redémarrer la machine à distance.  
