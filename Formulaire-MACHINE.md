@@ -14,7 +14,7 @@ Nul besoin d'attendre le résultat de cette commande (qui peut être long) si vo
 
 Le titre de la page est le nom de la machine suivi de sa salle d'appartenance entre parenthèses.  
 
-Sous ce titre, sont présents dans des encadrés les informations collectées par Winlog à chaque arrêt du système de la machine distante.  
+Sous ce titre, sont présentes, dans des encadrés, les informations collectées par Winlog à chaque arrêt du système de la machine distante.  
 Il arrive qu'il faille plusieurs redémarrage d'un PC pour que la GPO s'applique correctement et que le script remonte enfin ces informations. Certains cas ont été constatés de non-remontée des données à l'usage.   
 
 Ces données sont systématiquement effacées lors d'un [rechargement intégral des machines et des salles](https://github.com/jbousquie/winlog/wiki/Initialisation-de-la-base) et ne seront alors disponibles qu'à la prochaine collecte (prochains arrêts des PC).  
