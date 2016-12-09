@@ -29,7 +29,7 @@ Il peut arriver que les librairies de chiffrement (SSL/TLS) d'anciennes versions
 Dans ce cas, il faudrait soit installer d'anciennes versions de ces librairies sur le serveur Winlog, soit laisser le trafic passer en clair entre les postes et le serveur Winlog (non recommandé), ... soit ne pas monitorer simplement les postes ayant ces anciens systèmes.  
 
 #### Comment le détecter ?
-Vérifiez en premier lieu que le poste Windows est enregistré dans Active Directory et qu'il se trouve bien dans l'une des branches de recherche déclarée.  
+Vérifiez en premier lieu que le poste Windows est enregistré dans Active Directory et qu'il se trouve bien dans l'une des branches de recherche déclarée dans le fichier `winlog_admin_conf.php`.   
 Vérifiez ensuite que la GPO délivrant les scripts VBS s'applique bien sur lui en tapant ceci en ligne de commande directement sur le poste Windows concerné : 
 ```
 C:\> gpresult /z
