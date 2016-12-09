@@ -30,5 +30,18 @@ Si vos machines vous semblent mal placées ensuite (trop haut, trop à droite, e
 On définit en premier lieu une taille du rectangle représentant chaque machine en pixels avec les variables : 
 
 * `$largeur["nomSalle"]` et `$hauteur["nomSalle"]`  
-et on définit la taille de la police des caractères qui seront écrit dans ces rectangles avec `$police["nomSalle"]`.   
+
+et on définit la taille de la police des caractères qui seront écrit dans ces rectangles avec la variable `$police["nomSalle"]`.   
+
+Les machines sont réparties ensuite dans des rangées.  
+On peut disposer d'autant de rangées qu'on le souhaite. Il faut au moins une rangée, contenant au moins une machine pour que le plan de la salle s'affiche correctement.  
+Chacune de ces rangées peut être affichée soit horizontalement, soit verticalement.  
+Chacune de ces rangées peut posséder un espacement différent entre les machines qu'elle contient.  
+Pour définir une rangée (ou ligne de machines), on crée donc un ensemble de variables, indexé par un nombre entier différent pour chaque rangée :  
+
+* `$orientation["nomSalle"][index]` : valeurs possibles `"H"` ou `"V"`, la rangée est horizontale ou verticale.  
+* `$ligne_coord["nomSalle"][index] = array(x, y);` où (x, y) sont les coordonnées depuis l'origine de la rangée.  
+* `$ligne_machines["nomSalle"][index] = array('machine1', 'machine2', ..., 'machineN');` est le tableau des noms de machines disposées sur cette ligne.  
+* `$shift["nomSalle"][index]` est la valeur en pixel d'espacement entre chaque machine de cette ligne.  
+
  
