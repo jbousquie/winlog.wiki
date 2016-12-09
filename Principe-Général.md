@@ -16,4 +16,4 @@ Le principe de fonctionnement est le suivant :
 * Quand ils sont exécutés sur une machine du parc, ces scripts émettent une requête https vers le _front-end_ et Winlog met à jour la base de données en conséquence.
 * L'interface d'administration permet de consulter l'état en cours des connexions et rafraîchit le rendu des données à une fréquence fixée.  
 
-![Schéma de fonctionnement](http://wiki.bousquie.fr/Home/winlog/schemaWinlog.png?attredirects=0)
+![Schéma de fonctionnement](http://jerome.bousquie.fr/winlog/images/schemaWinlog.png)
