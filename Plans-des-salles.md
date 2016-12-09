@@ -7,6 +7,13 @@ Pour que le plan d'une salle soit accessible depuis l'interface de surveillance 
 Ce fichier doit être placé dans le répertoire `admin/salles`.  
 Dès qu'un fichier `nomSalle.php` existe dans le répertoire `admin/salles`, un lien vers le plan de salle apparaît sur le nom de la salle dans l'interface de surveillance des connexions en cours.  
 
+### Ce qu'affiche le plan
+Le plan affiche **uniquement les machines qui vont être déclarées dans le fichier** du plan.  
+Les machines sont affectées, lors de leur récupération depuis Active Directory, dans des groupes de machines (ou salles).  
+Un groupe de machines, une salle, peut donc contenir par exemple 50 machines.  
+Si vous ne déclarez que 12 machines dans le fichier du plan de cette salle, seules ces 12 machines seront visibles dans le plan.  
+Le nombre de machines affichées dans un plan peut donc différer du nombre total de machines contenues dans un groupe tel qu'il est calculé et affiché dans l'interface de suivi des connexions en cours.  
+
 ### Contenu du fichier
 Le fichier `nomSalle.php` doit contenir un ensemble d'éléments de tableaux php, ayant tous comme clé la valeur `"nomSalle"` :  
 
