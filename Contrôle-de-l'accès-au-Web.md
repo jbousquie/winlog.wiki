@@ -84,3 +84,5 @@ Le script `(de)bloque.php` récupère l'identifiant de la salle, puis le nom du 
 
 Le script shell `(de)bloque.sh` copie (ou supprime) le fichier de liste d'adresse IP demandé du répertoire `salles` dans le répertoire de la base de filtre de SquidGuard `db/salles` et demande le rechargement de la configuration de Squid pour que la nouvelle base soit prise en compte.  
 Il met aussi à jour le répertoire `rep_salles` dans lequel Winlog vient régulièrement s'informer des noms des salles bloquées.  
+
+![blocage Web](http://jerome.bousquie.fr/winlog/images/ConnexionsEnCours.png)
