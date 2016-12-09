@@ -12,7 +12,7 @@ La liste des processus en cours est actualisée automatiquement tant que le form
 Si vous disposez des droits requis, deux boutons s'affichent au dessus de la liste des processus, permettant d'[éteindre ou de redémarrer](https://github.com/jbousquie/winlog/wiki/Arr%C3%AAt---Reboot-d'une-machine-du-parc) la machine distante.  
 Nul besoin d'attendre le résultat de cette commande (qui peut être long) si vous cliquez sur l'un de ces boutons :  vous pouvez immédiatement fermer l'onglet en cliquant sur le symbole `[X]` à côté du nom de la machine en titre.  
 
-Le titre de la page est le nom de la machine suivi de sa salle d'appartenance entre parenthèse.  
+Le titre de la page est le nom de la machine suivi de sa salle d'appartenance entre parenthèses.  
 
 Sous ce titre, sont présents dans des encadrés les informations collectées par Winlog à chaque arrêt du système de la machine distante.  
 Il arrive qu'il faille plusieurs redémarrage d'un PC pour que la GPO s'applique correctement et que le script remonte enfin ces informations. Certains cas ont été constatés de non-remontée des données à l'usage.   
