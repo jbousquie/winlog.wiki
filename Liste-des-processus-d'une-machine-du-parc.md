@@ -1,5 +1,7 @@
 ## Liste des processus d'une machine
 
+![Processus en cours](http://jerome.bousquie.fr/winlog/images/MachineEnCours.png)
+
 ### Serveur Web
 _(sur le serveur Windows)_   
 
