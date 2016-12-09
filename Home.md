@@ -12,6 +12,8 @@
 
 [Initialisation](https://github.com/jbousquie/winlog/wiki/Initialisation-de-la-base)
 
+[Paramétrage des plans de salles]()  
+
 
 [Génération et déploiement des scripts clients](https://github.com/jbousquie/winlog/wiki/G%C3%A9n%C3%A9ration-et-d%C3%A9ploiement-des-scripts-clients)
 
