@@ -26,7 +26,7 @@ Exemple : jaune signifie qu'une machine au moins de cette salle n'a pas été ut
 Si vous avez les droits requis, un lien _(bloque)_ ou _(débloque)_ est affiché à droite du carré de couleur et vous permet en un clic de bloquer/débloquer les accès Web de l'ensemble de la salle.  
 Si vous n'avez pas les droits, l'état de l'accès Web de la salle est simplement affiché : accès autorisé ou bloqué. 
 
-Si un fichier de plan de la salle existe, alors le nom de la salle devient un lien vers l'affichage du plan de cette salle.  
+Si un fichier de plan de la salle existe, alors le nom de la salle devient un lien vers l'affichage du [plan de cette salle](https://github.com/jbousquie/winlog/wiki/Formulaire-SALLE).  
 Note importante : les machines affichées sont uniquement celles déclarées dans le fichier plan et peuvent être moins nombreuses que celles collectées dans le regroupement par salles.  
 De même, un code couleur (disons rouge) peut ne pas être visible dans les machines du plan, si machine correspondant au code rouge n'a pas été déclarée dans le fichier du plan.  
 
@@ -36,5 +36,5 @@ Sous le nom d'une salle, sont listées les connexions en cours, ordonnées par n
 Sont affichés en ligne : le nom de la machine, l'heure de connexion, l'adresse IP de la machine, le compte utilisateur utilisé, le prénom et le nom de l'utilisateur et son groupe d'appartenance.  
 Les lignes de connexions des utilisateurs appartenant au groupe défini par la variable `$lib_personnel` dans le fichier de configuration sont affichées en gras. Ceci permet de repérer en un coup d'oeil par exemple les enseignants des étudiants dans une salles.  
 
-Le nom de chaque machine est un lien vers le formulaire de la machine qui permet de consulter des informations collectées automatiquement par Winlog sur elle : OS, adresse IP ou MAC, marque, modèle, etc.
+Le nom de chaque machine est un lien vers le [formulaire de la machine](https://github.com/jbousquie/winlog/wiki/Formulaire-MACHINE) qui permet de consulter des informations collectées automatiquement par Winlog sur elle : OS, adresse IP ou MAC, marque, modèle, etc.
 Cet écran permet aussi de voir l'ensemble des processus en cours sur la machine et, pour les personnes autorisées, d'éteindre ou de redémarrer la machine à distance.  
