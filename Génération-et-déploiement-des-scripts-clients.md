@@ -30,7 +30,7 @@ Dans ce cas, il faudrait soit installer d'anciennes versions de ces librairies s
 
 #### Comment le détecter ?
 Vérifiez en premier lieu que le poste Windows est enregistré dans Active Directory et qu'il se trouve bien dans l'une des branches de recherche déclarée dans le fichier `winlog_admin_conf.php`.   
-Vérifiez ensuite que la GPO délivrant les scripts VBS s'applique bien sur lui en tapant ceci en ligne de commande directement sur le poste Windows concerné : 
+Vérifiez ensuite que la GPO délivrant les scripts VBS s'applique bien sur lui en tapant, en ligne de commande directement sur le poste Windows concerné, ceci : 
 ```
 C:\> gpresult /z
 ```
@@ -42,5 +42,5 @@ Si tout est bon, copiez alors le fichier `logon.vbs` généré localement sur le
 ```vbs
 'On error resume next
 ```
-Enregistrez le fichier modifié et exéctutez le en double-cliquant dessus.  
+Enregistrez le fichier modifié et exécutez le en double-cliquant dessus.  
 Si un message vous indique quelque chose comme _"le message reçu est inattendu ou mal formé"_, alors c'est qu'il y a incompatibilité entre les librairies SSL/TLS clientes et serveurs.  
