@@ -44,4 +44,28 @@ Pour définir une rangée (ou ligne de machines), on crée donc un ensemble de v
 * `$ligne_machines["nomSalle"][index] = array('machine1', 'machine2', ..., 'machineN');` est le tableau des noms de machines disposées sur cette ligne.  
 * `$shift["nomSalle"][index]` est la valeur en pixel d'espacement entre chaque machine de cette ligne.  
 
- 
+Exemple commenté :  
+```php
+// Salle A102 : fichier A102.php
+$orix_salle["A102"] = 50;          // le coin supérieur de la salle est placé à x = 50, y = 200 pixels 
+$oriy_salle["A102"] = 200;         // du coin supérieur de la fenêtre du browser
+$largeur_salle["A102"] = 1050;     // le rectangle de fond fait 1050 pixels de large sur 570 de haut
+$hauteur_salle["A102"] = 570;
+$orix["A102"] = 20;                // l'origine du contenu de la salle est placé à x = 20, y = 50 du coin
+$oriy["A102"] = 50;                // supérieur gauche du plan précédemment défini
+$largeur["A102"] = 120;            // les machines de cette salle ont une taille de 120 x 60 pixels
+$hauteur["A102"] = 60;
+$police["A102"] = 11;              // les caractères de la police ont la taille 11
+
+// rangée 0
+$orientation["A102"][0]="H";           // cette rangée est Horizontale
+$ligne_coord["A102"][0] = array(0, 0); // elle est placée à (0,0) de l'origine
+$ligne_machines["A102"][0] = array('A102D1','A102D2','A102D3','A102D4', 'A102D5','A102D6','A102D7'); // elle contient ces machines
+$shift["A102"][0] = 20;               // qui sont espacées de 20 pixels les unes des autres
+
+// rangée 1
+$orientation["A102"][1]="V";          // cette rangée est Verticale
+$ligne_coord["A102"][1] = array(100, 70);
+$ligne_machines["A102"][1] = array('A102Z1','A102C1','A102C2','A102C3','A102C4','A102C5','A102C6');
+$shift["A102"][1] = 20;
+```
