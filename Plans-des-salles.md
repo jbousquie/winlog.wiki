@@ -29,7 +29,6 @@ Si vos machines vous semblent mal placées ensuite (trop haut, trop à droite, e
 #### Rangées de machines
 On définit en premier lieu une taille du rectangle représentant chaque machine en pixels avec les variables : 
 
-* `$largeur["nomSalle"]` et `$hauteur["nomSalle"]`
-et on définit la taille de la police des caractères qui seront écrit dans ces rectangles : 
-
-* `$police["nomSalle"]` 
+* `$largeur["nomSalle"]` et `$hauteur["nomSalle"]`  
+et on définit la taille de la police des caractères qui seront écrit dans ces rectangles avec `$police["nomSalle"]`.   
+ 
