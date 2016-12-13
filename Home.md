@@ -24,14 +24,14 @@ Ces fonctionnalités sont optionnelles et ne concernent que le suivi en direct d
 [Arrêt/reboot d'une machine du parc](https://github.com/jbousquie/winlog/wiki/Arr%C3%AAt---Reboot-d'une-machine-du-parc)   
 [Vue en direct des accès à la black-list SquidGuard](https://github.com/jbousquie/winlog/wiki/Acc%C3%A8s-black-list-de-SquidGuard)  
 [Blocage/déblocage des accès Web d'une salle](https://github.com/jbousquie/winlog/wiki/Contr%C3%B4le-de-l'acc%C3%A8s-au-Web)  
-[Liste des connexions Wifi du jour]()  
+[Liste des connexions Wifi du jour](https://github.com/jbousquie/winlog/wiki/WIFI)  
 
 ## Utilisation
 
 [Monitoring live](https://github.com/jbousquie/winlog/wiki/Suivi-des-connexions-en-cours)   
 [Formulaire SALLE](https://github.com/jbousquie/winlog/wiki/Formulaire-SALLE)   
 [Formulaire MACHINE](https://github.com/jbousquie/winlog/wiki/Formulaire-MACHINE)  
-[Liste de connexions Wifi du jour](https://github.com/jbousquie/winlog/wiki/WIFI)   
+[Liste de connexions Wifi du jour]()   
 [Recherches](https://github.com/jbousquie/winlog/wiki/Recherches)   
 _[Statistiques](https://github.com/jbousquie/winlog/wiki/Statistiques)  (à venir ...)_ 
 
