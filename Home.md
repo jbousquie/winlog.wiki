@@ -35,5 +35,5 @@ Ces fonctionnalités sont optionnelles et ne concernent que le suivi en direct d
 [Recherches](https://github.com/jbousquie/winlog/wiki/Recherches)   
 _[Statistiques](https://github.com/jbousquie/winlog/wiki/Statistiques)  (à venir ...)_ 
 
-_[Ma salle live]() (en cours de rédaction)_
+[Ma salle live](https://github.com/jbousquie/winlog/wiki/Ma-salle-live)
 
