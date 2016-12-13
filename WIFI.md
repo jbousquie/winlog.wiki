@@ -3,7 +3,7 @@
 Bien que les connexions WIFI n'aient rien à voir avec les connexions Windows du domaine Active Directory, Winlog peut suivre les connexions WIFI en cours.  
 
 Le principe de collecte des sessions WIFI ouvertes ressemble à celui de collecte des sessions Windows.  
-En effet, quand un utilisateur se connecte au portail Web d'authentification WIFI celui va émettre une requête http vers le frontal `http://server.winlog/wifi/`.   
+En effet, quand un utilisateur se connecte au portail Web d'authentification WIFI celui va émettre une requête POST http vers le frontal `http://server.winlog/wifi/`.   
 Le script `index.php` situé à cet emplacement se charge alors de récupérer les informations de connexion (`username`, mais aussi adresse `IP`, `user-agent`) dès que l'authentification est validée.  
 
 ### Principe
@@ -48,6 +48,7 @@ C'est cette page qui réalise alors la requête vers Winlog à partir du `userna
 
 #### Page de notification de connexion au WIFI
 La page peut être placée sur n'importe quel autre serveur Web de l'établissement. La seule contrainte est qu'elle soit livrée sous un nom de domaine général identique à celui d'où était livrée la page de login du portail captif.  
+Ce serveur doit bien sûr pouvoir atteindre le serveur Winlog sur son port 80 ou 443.  
 Exemple :  
 * portail captif : `https://portail.iut-rodez.fr/`  
 * page de notification : `http://warning.iut-rodez.fr/`  
@@ -64,7 +65,16 @@ Saisissez simplement les valeurs relatives à votre déploiement dans ces variab
 ```php
 // domaine établissement
 $domain = "iut-rodez.fr";
-// url winlog
+// url du serveur winlog
 $url_winlog = "http://winlog.iut.rdz/wifi/";
 ```
 
+#### Serveur Winlog
+Le serveur Winlog est par défaut prêt à recevoir les requêtes et les stocker dans la base.  
+Vous devez néanmoins autoriser l'adresse IP du serveur Web présentant la page de notification, qui se comporte alors comme un client Web du point du vue de Winlog.  
+Dans `admin/winlog_admin_conf.php` :  
+```php
+// WIFI
+// adresse IP du serveur émettant la requête de log Wifi
+$portal_message_ip = "192.168.10.20";
+```
