@@ -7,7 +7,8 @@ En effet, quand un utilisateur se connecte au portail Web d'authentification WIF
 Le script `index.php` situé à cet emplacement se charge alors de récupérer les informations de connexion (`username`, mais aussi adresse `IP`, `user-agent`) dès que l'authentification est validée.  
 
 ### Principe
-#### Sur le formulaire d'authentification du portail captif, on ajoute la création d'un cookie stockant le `username` sous le domaine global de l'établissement (ex : `iut-rodez.fr`) juste avant l'envoi du formulaire au serveur d'authentification.   
+#### Formulaire de login du portail captif
+Sur le formulaire d'authentification du portail captif, on ajoute la création d'un cookie stockant le `username` sous le domaine global de l'établissement (ex : `iut-rodez.fr`) juste avant l'envoi du formulaire au serveur d'authentification.   
 
 Exemple : 
 ```html
@@ -35,3 +36,8 @@ Exemple :
   </body>
 </html>
 ```
+
+Il convient bien évidemment de faire le même traitement sur le formulaire présenté à l'utilisateur en cas d'erreur de saisie de ses identifiants.  
+Vous trouverez deux exemples `login.html` et loginFailed.html` déployés sur un FortiPortal d'un firewal Fortigate ici :   
+https://github.com/jbousquie/winlog/blob/master/admin/scripts_distants/wifi/login.html   
+https://github.com/jbousquie/winlog/blob/master/admin/scripts_distants/wifi/loginFailed.html   
