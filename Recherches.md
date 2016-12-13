@@ -1,6 +1,9 @@
 ## Recherches
 
-### Recherche de connexions
+### Sommaire
+[Recherche de connexions Windows](Recherche de connexions Windows)
+
+### Recherche de connexions Windows
 Qui s'est connecté depuis mon réseau des personnels 192.168.0.0/16 ?   
 ![recherche connexions](http://jerome.bousquie.fr/winlog/images/RechercheConnexionsGenerique.png)   
 Ces personnes-ci :   
