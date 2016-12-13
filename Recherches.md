@@ -1,9 +1,9 @@
 ## Recherches
 
 ### Sommaire
-[Recherche de connexions Windows](#Recherche de connexions Windows)  
+[Recherche de connexions Windows](# Recherche de connexions Windows)  
 [Recherche de machines](#Recherche de machines)  
-[Recherche de connexions WIFI](#Recherche de connexions WIFI)
+[Recherche de connexions WIFI](# Recherche de connexions WIFI)
 
 ### Recherche de connexions Windows
 Qui s'est connecté depuis mon réseau des personnels 192.168.0.0/16 ?   
@@ -11,7 +11,7 @@ Qui s'est connecté depuis mon réseau des personnels 192.168.0.0/16 ?
 Ces personnes-ci :   
 ![résultat connexions](http://jerome.bousquie.fr/winlog/images/ResultatConnexionsGenerique.png)   
 
-### Recherche de machines
+###Recherche de machines
 Où sont mes machines DELL ?   
 ![DELL ?](http://jerome.bousquie.fr/winlog/images/RechercheMachinesGenerique2.png)   
 Elles sont là  ...   
