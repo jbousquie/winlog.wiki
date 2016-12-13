@@ -19,3 +19,7 @@ Ces personnes-ci ...
 ![Android Wifi trouvés](http://jerome.bousquie.fr/winlog/images/ResultatRechercheWifi.png)  
 
 ### Recherche d'utilisateurs
+Qui sont les utilisateurs de la filière GEA ?
+![Utilisateurs GEA](http://jerome.bousquie.fr/winlog/images/RechercheUtilisateur.png)  
+Ce sont eux :  
+![Utilisateurs GEA](http://jerome.bousquie.fr/winlog/images/ResultatRechercheUtilisateur.png)  
