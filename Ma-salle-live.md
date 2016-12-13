@@ -6,7 +6,7 @@ Exemple : les enseignants dans un IUT.
 Un utilisateur _autorisé_ se connectant à l'interface d'administration de Winlog se verra afficher un message d'interdiction d'accès à cette interface.  
 Néanmoins un lien permettant de "voir les connexions Windows en cours dans sa salle" lui sera proposé.  
 
-Ce lien permet alors d'afficher, après authentification, <b>uniquement</b> les connexions des utilisateurs de la salle depuis laquelle est faite la demande.  
+Ce lien permet alors d'afficher, après authentification, <b>uniquement les connexions des utilisateurs de la salle</b> depuis laquelle est faite la demande.  
 L'utilisateur a alors aussi le droit de débloquer/bloquer l'accès Web de la salle dans laquelle il se trouve (y compris son poste).  
 Si le lien est cliqué depuis une machine hors d'une des salles, un message d'interdiction est présenté.  
 
