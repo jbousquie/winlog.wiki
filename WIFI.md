@@ -9,6 +9,7 @@ Le script `index.php` situé à cet emplacement se charge alors de récupérer l
 ### Principe
 #### Formulaire de login du portail captif
 Sur le formulaire d'authentification du portail captif, on ajoute la création d'un cookie stockant le `username` sous le domaine global de l'établissement (ex : `iut-rodez.fr`) juste avant l'envoi du formulaire au serveur d'authentification.   
+Ce cookie a une durée de vie très courte (1 minute) et est détruit à chaque passage sur la page.  
 
 Exemple : 
 ```html
@@ -41,3 +42,29 @@ Il convient bien évidemment de faire le même traitement sur le formulaire pré
 Vous trouverez deux exemples `login.html` et loginFailed.html` déployés sur un FortiPortal d'un firewal Fortigate ici :   
 https://github.com/jbousquie/winlog/blob/master/admin/scripts_distants/wifi/login.html   
 https://github.com/jbousquie/winlog/blob/master/admin/scripts_distants/wifi/loginFailed.html   
+
+Dès que l'authentification est réussie l'utilisateur est redirigé vers une page Web de notification qui lui donne des informations sur les usages du WIFI dans l'établissement.   
+C'est cette page qui réalise alors la requête vers Winlog à partir du `username` lu dans le cookie.   
+
+#### Page de notification de connexion au WIFI
+La page peut être placée sur n'importe quel autre serveur Web de l'établissement. La seule contrainte est qu'elle soit livrée sous un nom de domaine général identique à celui d'où était livrée la page de login du portail captif.  
+Exemple :  
+* portail captif : `https://portail.iut-rodez.fr/`  
+* page de notification : `http://warning.iut-rodez.fr/`  
+
+La page de notification est un script php qui fait ceci : 
+* récupération du `username` depuis le cookie accessible depuis tout le domaine,
+* suppression immédiate du cookie,
+* récupération de l'adresse IP et du user-agent du client connecté
+* envoi d'une requête http avec ces données à Winlog
+* affichage d'un texte de validation de l'authentification et d'information sur les usages du Wifi à l'utilisateur.  
+
+L'exemple de script à déployer sur le serveur délivrant cette page est disponible ici : https://github.com/jbousquie/winlog/blob/master/admin/scripts_distants/wifi/index.php    
+Saisissez simplement les valeurs relatives à votre déploiement dans ces variables en début de script :  
+```php
+// domaine établissement
+$domain = "iut-rodez.fr";
+// url winlog
+$url_winlog = "http://winlog.iut.rdz/wifi/";
+```
+
