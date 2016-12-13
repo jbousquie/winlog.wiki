@@ -11,4 +11,11 @@ Où sont mes machines DELL ?
 ![DELL ?](http://jerome.bousquie.fr/winlog/images/RechercheMachinesGenerique2.png)   
 Elles sont là  ...   
 ![DELL trouvés](http://jerome.bousquie.fr/winlog/images/ResultatMachinesGenerique2.png)   
+
+### Recherche de connexions WIFI
+Qui utilise des smartphones Android depuis le réseau Wifi ?
+![Android Wifi](http://jerome.bousquie.fr/winlog/images/RechercheWifi.png)  
+Ces personnes-ci ...
+![Android Wifi trouvés](http://jerome.bousquie.fr/winlog/images/ResultatRechercheWifi.png)  
+
 ### Recherche d'utilisateurs
