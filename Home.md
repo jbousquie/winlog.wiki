@@ -31,7 +31,7 @@ Ces fonctionnalités sont optionnelles et ne concernent que le suivi en direct d
 [Monitoring live](https://github.com/jbousquie/winlog/wiki/Suivi-des-connexions-en-cours)   
 [Formulaire SALLE](https://github.com/jbousquie/winlog/wiki/Formulaire-SALLE)   
 [Formulaire MACHINE](https://github.com/jbousquie/winlog/wiki/Formulaire-MACHINE)  
-[Liste de connexions Wifi du jour]()   
+[Liste de connexions Wifi du jour](https://github.com/jbousquie/winlog/wiki/WIFI)   
 [Recherches](https://github.com/jbousquie/winlog/wiki/Recherches)   
 _[Statistiques](https://github.com/jbousquie/winlog/wiki/Statistiques)  (à venir ...)_ 
 
