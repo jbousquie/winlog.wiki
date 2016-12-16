@@ -125,7 +125,10 @@ Dans ce cas, on déclare explicitement les noms des `OU` à exclure de chaque ty
 $OU_machines_exclusion = array( "TEST" );
 $OU_personnes_exclusion = array( "TEST" );
 ```
-Laisser des tableaux vides si pas d'exclusion souhaitée : `array();`
+Laisser des tableaux vides si pas d'exclusion souhaitée : `array();`  
+
+**Note importante** : Par défaut, un serveur Active Directory ne retourne au maximum que 1000 lignes de résultats .   
+Si dans l'une de vos branches personnels ou machines, vous avez plus de 1000 occurrences à récupérer, il faudra alors soit modifier la valeur maximale de retour sur le serveur AD (https://msdn.microsoft.com/en-us/library/aa746414(v=vs.85).aspx ), soit 
 
 #### Paramètre de connexion à la base de données MySQL
 ```php
