@@ -15,3 +15,9 @@ Les scripts sont exécutés par le système soit au moment de l'ouverture de la 
 Le client VBS émet des requêtes https vers le serveur Winlog afin de chiffrer le trafic de point à point.  
 Cependant, en l'état actuel, le script ne vérifie pas la validité du certificat (le serveur Winlog peut porter un nom interne ou être accédé par une adresse IP, qui ne seraient pas reconnus par une autorité externe de certification comme celles fournies dans les navigateurs).  
 Si on souhaite vérifier le certificat, il est alors nécessaire de changer le code du client VBS et de déclarer l'autorité qui sera utilisée.  
+
+### Qu'est-ce que le code applicatif partagé ?
+Le client VBS joint dans chaque requête un code connu du serveur (une chaîne de caractères). Si ce code n'est pas joint à la requête, cette dernière est simplement ignorée par le serveur.  
+Le script VBS est généré en tenant compte du code déclaré dans le fichier de configuration de Winlog.  
+
+Une amélioration pourrait être de modifier la valeur de ce code chaque jour dans le fichier de configuration par un script et que le serveur AD télécharge les fichiers générés et les copie à l'endroit ad hoc dans son arborescence pour qu'ils soient pris en compte par la GPO.  
