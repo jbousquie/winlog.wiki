@@ -21,3 +21,16 @@ Le client VBS joint dans chaque requête un code connu du serveur (une chaîne d
 Le script VBS est généré en tenant compte du code déclaré dans le fichier de configuration de Winlog.  
 
 Une amélioration pourrait être de modifier la valeur de ce code chaque jour dans le fichier de configuration par un script et que le serveur AD télécharge les fichiers générés et les copie à l'endroit ad hoc dans son arborescence pour qu'ils soient pris en compte par la GPO.  
+
+### Injection dans la base de données
+Toutes les valeurs insérées ou mises à jour dans la base Winlog passent par le filtre d'échappement des chaînes de caractères dédié du SGBD.   
+Exemple pour MySQL : http://php.net/manual/fr/mysqli.real-escape-string.php   
+
+### Protection des flux réseau
+Winlog est une architecture qui, si on déploie toutes ses fonctionnalités externes, peut mettre en oeuvre plusieurs serveurs. Il convient donc de régler finement les autorisations sur le réseau pour ne laisser passer que les trafics nécessaires :  
+* PC -> serveur Winlog : https 443  
+* Serveur Winlog -> Squid : http ou https (blocage web)
+* Serveur message interdiction blacklist Squidguard -> Serveur Winlog : http (affichage accès blacklist live)
+* Serveur Winlog -> Serveur Windows + web : http ou https (arret/reboot des PC + liste processus)  
+* Serveur affichage de connexion réussi au portail Wifi -> Serveur Winlog : http (log Wifi)  
+
