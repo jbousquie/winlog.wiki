@@ -37,3 +37,7 @@ _[Statistiques](https://github.com/jbousquie/winlog/wiki/Statistiques)  (à veni
 
 [Ma salle live](https://github.com/jbousquie/winlog/wiki/Ma-salle-live)
 
+## Sécurité
+
+[Comprendre et paramétrer la sécurité de Winlog](https://github.com/jbousquie/winlog/wiki/S%C3%A9curit%C3%A9)
+
