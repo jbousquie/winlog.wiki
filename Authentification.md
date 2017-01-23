@@ -111,6 +111,5 @@ Dans le fichier `winlod_admin_conf.php` :
 $administrateurs = array("CAS_user1");
 ```
 <br/>
-### Mode LDAP
-L'authentification LDAP est à venir dans Winlog, pas encore implémentée.  
+
 
