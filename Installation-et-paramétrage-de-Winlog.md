@@ -117,7 +117,7 @@ $ldap_personnes = array(
 ```
 
 
-* Tableau des exclusions
+* Tableau des exclusions  
 On peut vouloir ne pas récupérer certaines `OU` des résultats des recherches sur les machines ou sur les compte précédents.  
 Dans ce cas, on déclare explicitement les noms des `OU` à exclure de chaque type de recherche : 
 ```php
