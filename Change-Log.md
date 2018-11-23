@@ -1,3 +1,9 @@
+## 1.4.0
+* Possibilité de démarrer des machines à distance (Wake On LAN), machine par machine ou salle par salle.  
+* Possibilité de démarrer/arrêter un script distant prédéfini sur les machines.  
+* fix : redémarrage/arrêt d'une machine ou d'une salle.  
+* fix : rechargement des machines => mise à jour de la salle d'affectation.  
+
 ## 1.3.0
 * Ajout authentification LDAP _(merci à Bertrand Calonnec de l'IUT de Brest pour sa contribution)_
 * Ajout recherche et affichage des groupes dans les logs du Wifi
