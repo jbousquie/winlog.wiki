@@ -1,3 +1,6 @@
+## _1.6.0 en cours_
+* Démon ping : toutes les machines dont les IP sont collectées sont pingées en boucle.  
+
 ## 1.5.0
 * Fonctionnalité Trombinoscope : affichage optionnel des photos des utilisateurs sur survol à la souris de leur prénom, nom ou username.  
 * fix : collecte des IPs des connexions en cours, en plus de la collecte sur l'initiation d'une connexion, sur recup_salles()  
