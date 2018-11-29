@@ -1,3 +1,7 @@
+## 1.5.0
+* Fonctionnalité Trombinoscope : affichage optionnel des photos des utilisateurs sur survol à la souris de leur prénom, nom ou username.  
+* fix : collecte des IPs des connexions en cours, en plus de la collecte sur l'initiation d'une connexion, sur recup_salles()  
+
 ## 1.4.0
 * Possibilité de démarrer des machines à distance (Wake On LAN), machine par machine ou salle par salle.  
 * Possibilité de démarrer/arrêter un script distant prédéfini sur les machines.  
