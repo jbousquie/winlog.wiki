@@ -1,4 +1,4 @@
-##Suivi en direct des accès à la black-list SquidGuard
+## Suivi en direct des accès à la black-list SquidGuard
 
 Si vous avez déployé dans votre organisation un filtrage des accès au Web avec Squid et SquidGuard, il vous est possible de suivre dans Winlog en temps réel qui est bloqué par SquidGuard : la ligne de la connexion tentant un accès interdit se met à clignoter de la couleur du thème bloqué (pornographie, violence, jeux, téléchargements, etc).  
 
