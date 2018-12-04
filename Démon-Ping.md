@@ -42,6 +42,8 @@ $seuil_couleur_ping = 120;
 À partir de ce moment, les machines des plans de salles qui ont répondu au ping depuis un délai inférieur à `$seuil_couleur_ping` prennent une couleur verte si aucune connexion Windows n'est en cours.   
 ![ping](http://jerome.bousquie.fr/winlog/images/PingCouleur.png)   
 
+Par ailleurs, dans la liste générale des connexions Windows en cours, si une machine devait n'avoir plus répondu au ping depuis un moment alors que Winlog continue de voir une connexion active, le nom de la machine est alors grisé.  
+![pingGris](http://jerome.bousquie.fr/winlog/images/PingGris.png) 
 
 Section complète du ping dans le fichier de configuration `winlog_admin_conf.php` : 
 ```php
