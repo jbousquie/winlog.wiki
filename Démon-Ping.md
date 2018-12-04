@@ -16,6 +16,34 @@ Ensuite, il convient d'ajuster les droits sur certains fichiers dans le réperto
 
 Enfin, il suffit d'éditer le fichier `winlog_admin_conf.php` pour paramétrer le ping.  
 Il est probable qu'il n'y ait rien à faire si les réglages par défaut conviennent.  
+Les valeurs à vérifier ou à modifier sont essentiellement celles-ci :  
+Pour activer/désactiver le mode ping :
+```php
+// Le démon de ping doit-il être activé. Mettre à false pour désactiver.
+$mode_ping = true;
+```
+Le timeout est le temps maximal d'attente d'une réponse d'une machine au ping : 
+```php
+// timeout si pas de réponse au ping en milliseconde
+$ping_timeout = 100;
+```
+La localisation du binaire php sur le système est impérative : 
+```php
+// chemin vers php : où se trouve le moteur php sur le système
+$php_path = "/usr/bin/php5";
+```
+Au bout de quel délai la couleur des machines n'ayant pas encore répondu à au moins un ping change-t-elle dans la console d'administration de Winlog : 
+```php
+// seuil de temps en secondes avant changement de couleur du statut "pinguée" d'une machine 
+$seuil_couleur_ping = 120;
+```
+À chaque clic sur le menu `Ajout/mise à jour de machines ou de salles` de la section Gestion du menu principal de la console d'administration, l'ensemble des adresses IP déjà collectées par Winlog sont transmises au démon ping et celui-ci est relancé.  
+
+À partir de ce moment, les machines des plans de salles qui ont répondu au ping depuis un délai inférieur à `$seuil_couleur_ping` prennent une couleur verte si aucune connexion Windows n'est en cours.   
+![ping](http://jerome.bousquie.fr/winlog/images/PingCouleur.png)   
+
+
+Section complète du ping dans le fichier de configuration `winlog_admin_conf.php` : 
 ```php
 // Ping : s'appuie sur la commande système fping
 // NOTE : tous les chemins doivent être absolus ! l'utilisateur apache www-data ne connait pas forcément l'environnement.
@@ -43,27 +71,6 @@ $winlog_ping_debug = false;
 $php_path = "/usr/bin/php5";
 // chemin vers le script winlog de collecte des résultats du ping
 $winlog_get_ping = "/var/www/html/admin/get_ping.php";
-// seuil de temps en secondes avant changement de couleur du statut "pinguée" d'une machine 
-$seuil_couleur_ping = 120;
-```
-Les valeurs à vérifier ou à modifier sont essentiellement celles-ci : 
-Pour activer/désactiver le mode ping :
-```php
-// Le démon de ping doit-il être activé. Mettre à false pour désactiver.
-$mode_ping = true;
-```
-Le timeout est le temps maximal d'attente d'une réponse d'une machine au ping : 
-```php
-// timeout si pas de réponse au ping en milliseconde
-$ping_timeout = 100;
-```
-La localisation du binaire php sur le système est impérative : 
-```php
-// chemin vers php : où se trouve le moteur php sur le système
-$php_path = "/usr/bin/php5";
-```
-Au bout de quel délai la couleur des machines n'ayant pas encore répondu à au moins un ping change-t-elle dans la console d'administration de Winlog : 
-```php
 // seuil de temps en secondes avant changement de couleur du statut "pinguée" d'une machine 
 $seuil_couleur_ping = 120;
 ```
