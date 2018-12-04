@@ -12,7 +12,7 @@ Chacune des machines représentées se voit affectée un code couleur correspond
 - jaune : pour 10 jours au moins sans connexion,
 - orange : pour 20 jours au moins sans connexion,
 - rouge : à partir de 30 jours sans connexion.  
-- vert : si une machine a répondu récemment au ping (optionnel, voir "Démon ping").
+- vert : si une machine a répondu récemment au ping _(optionnel, voir "Démon ping")_.
 
 Cette information permet de détecter rapidement si des machines ne sont pas utilisées pour une raison ou une autre (système HS, réseau débranché, souris manquante ...) en l'absence de remontée des utilisateurs.  
 
