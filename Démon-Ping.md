@@ -43,13 +43,13 @@ $seuil_couleur_ping = 120;
 ![ping](http://jerome.bousquie.fr/winlog/images/PingCouleur.png)   
 
 Par ailleurs, dans la liste générale des connexions Windows en cours, si une machine devait n'avoir plus répondu au ping depuis un moment alors que Winlog continue de voir une connexion active, le nom de la machine est alors grisé.  
-![pingGris](http://jerome.bousquie.fr/winlog/images/PingGris.png)  
+![pingGris](http://jerome.bousquie.fr/winlog/images/PingGris.png)   
 
-Enfin, chaque fois que le pointeur de la souris passe sur un nom de machine, un pop-up indique à la seconde, minute, heure ou jour près , le temps écouté depuis la dernière réponse au ping.
+Enfin, chaque fois que le pointeur de la souris passe sur un nom de machine, un pop-up indique à la seconde, minute, heure ou jour près , le temps écouté depuis la dernière réponse au ping.  
 ![pingPop](http://jerome.bousquie.fr/winlog/images/winlogPing.png) 
 
 
-# Section complète du ping dans le fichier de configuration `winlog_admin_conf.php` : 
+### Section complète du ping dans le fichier de configuration `winlog_admin_conf.php` : 
 ```php
 // Ping : s'appuie sur la commande système fping
 // NOTE : tous les chemins doivent être absolus ! l'utilisateur apache www-data ne connait pas forcément l'environnement.
