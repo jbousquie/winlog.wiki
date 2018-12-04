@@ -1,3 +1,6 @@
+![trombinoscope](http://jerome.bousquie.fr/winlog/images/Trombino.png)   
+
+
 Cette fonctionnalité permet d'afficher la photo de l'utilisateur chaque fois que le pointeur de la souris passe sur une zone _nom_, _prénom_ ou _username_.  
 Pour activer cette fonctionnalité, il suffit de donner dans le fichier de configuration `winlog_admin_conf.php` l'URL du répertoire distant (pas forcément sur le serveur Winlog) contenant les fichiers de photos des utilisateurs.  
 
