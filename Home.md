@@ -28,6 +28,7 @@ Ces fonctionnalités sont optionnelles et ne concernent que le suivi en direct d
 [Blocage/déblocage des accès Web d'une salle](https://github.com/jbousquie/winlog/wiki/Contr%C3%B4le-de-l'acc%C3%A8s-au-Web)  
 [Liste des connexions Wifi du jour](https://github.com/jbousquie/winlog/wiki/WIFI)  
 [Trombinoscope](https://github.com/jbousquie/winlog/wiki/Trombinoscope)  
+[Démon Ping](https://github.com/jbousquie/winlog/wiki/D%C3%A9mon-Ping) 
 
 ## Utilisation
 
