@@ -1,1 +1,53 @@
-ping
+Cette fonctionnalité permet à Winlog de démarrer un démon qui va pinguer en boucle toutes les machines connues et remonter les résultats en base de données.  
+
+Il est nécessaire au préalable d'installer l'utilitaire *fping* sur le serveur Winlog.  
+Debian / Ubuntu
+```bash
+sudo apt install fping
+```
+Red Hat / Centos
+```bash
+sudo yum install fping
+```
+Ensuite, il convient d'ajuster les droits sur certains fichiers dans le répertoire `admin/ping/` :  
+* les fichiers `liste_ip.txt`, 'liste_ping.txt` et `ping_error.log` doivent être accessibles en lecture/écriture à l'utilisateur apache/php (www-data sur les systèmes Ubuntu par exemple).  
+* le fichier `winlog_ping.conf` doit être accessible en lecture seule à cet utilisateur.  
+* les fichiers `winlog_ping.sh` et `winlog_start_ping.sh` doivent être exécutables par cet utilisateur.  
+
+Enfin, il suffit d'éditer le fichier `winlog_admin_conf.php` pour paramétrer le ping.  
+Il est probable qu'il n'y ait rien à faire si les réglages par défaut conviennent.  
+```php
+// Ping : s'appuie sur la commande système fping
+// NOTE : tous les chemins doivent être absolus ! l'utilisateur apache www-data ne connait pas forcément l'environnement.
+
+// Le démon de ping doit-il être activé. Mettre à false pour désactiver.
+$mode_ping = true;
+// fichier de configuration bash du démon de ping
+$winlog_ping_conf = "/var/www/html/admin/ping/winlog_ping.conf";
+// fichier de la liste d'adresses IP à pinger (fichierIN), doit être accessible en lecture/écriture
+$fichier_liste_ip = "/var/www/html/admin/ping/liste_ip.txt"; 
+// ficher de la liste des adresses ayant répondu au ping (fichierOUT), doit être accessible en lecture/écriture
+$fichier_liste_ping = "/var/www/html/admin/ping/liste_ping.txt";
+// timeout si pas de réponse au ping en milliseconde
+$ping_timeout = 100;
+// fichier bash de lancement du démon, doit être éxecutable (ne pas modifier)
+// laisser vide pour ne pas activer le démon ping : $winlog_start_ping = "";
+$winlog_start_ping = "/var/www/html/admin/ping/winlog_start_ping.sh";
+// fichier bash du démon pinger,  doit être éxecutable (ne pas modifier)
+$winlog_ping = "/var/www/html/admin/ping/winlog_ping.sh";
+// fichier de log
+$winlog_ping_error = "/var/www/html/admin/ping/ping_error.log";
+// mode debug : mettre à true pour voir les erreurs dans ŵinlog_ping_error.log
+$winlog_ping_debug = false;
+// chemin vers php : où se trouve le moteur php sur le système
+$php_path = "/usr/bin/php5";
+// chemin vers le script winlog de collecte des résultats du ping
+$winlog_get_ping = "/var/www/html/admin/get_ping.php";
+// seuil de temps en secondes avant changement de couleur du statut "pinguée" d'une machine 
+$seuil_couleur_ping = 120;
+```
+Les valeurs à vérifier ou à modifier sont essentiellement celles-ci : 
+```php
+// Le démon de ping doit-il être activé. Mettre à false pour désactiver.
+$mode_ping = true;
+```
