@@ -15,7 +15,7 @@ Ensuite, il convient d'ajuster les droits sur certains fichiers dans le réperto
 * les fichiers `winlog_ping.sh` et `winlog_start_ping.sh` doivent être exécutables par cet utilisateur.  
 
 Enfin, il suffit d'éditer le fichier `winlog_admin_conf.php` pour paramétrer le ping.  
-Il est probable qu'il n'y ait rien à faire si les réglages par défaut conviennent.  
+Il est probable qu'il n'y ait rien à faire si les réglages par défaut conviennent (voir en bas de page, l'intégralité du fichier).  
 Les valeurs à vérifier ou à modifier sont essentiellement celles-ci :  
 Pour activer/désactiver le mode ping :
 ```php
@@ -48,7 +48,8 @@ Par ailleurs, dans la liste générale des connexions Windows en cours, si une m
 Enfin, chaque fois que le pointeur de la souris passe sur un nom de machine, un pop-up indique à la seconde, minute, heure ou jour près , le temps écouté depuis la dernière réponse au ping.
 ![pingPop](http://jerome.bousquie.fr/winlog/images/winlogPing.png) 
 
-Section complète du ping dans le fichier de configuration `winlog_admin_conf.php` : 
+
+# Section complète du ping dans le fichier de configuration `winlog_admin_conf.php` : 
 ```php
 // Ping : s'appuie sur la commande système fping
 // NOTE : tous les chemins doivent être absolus ! l'utilisateur apache www-data ne connait pas forcément l'environnement.
