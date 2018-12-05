@@ -15,7 +15,7 @@ fping adresse_ip_d_une_machine_du_parc
 ```
 Si aucune réponse n'est obtenue, il faut s'assurer par exemple : 
 * que le protocole ICMP est bien autorisé sur le réseau du serveur Winlog vers les machines du parc,
-* que l'antivirus ou le pare-feu de la machine interrogée ne bloque pas le ping,
+* que l'antivirus ou le pare-feu de la machine interrogée ne bloque pas le ping,  
 sans quoi le démon ping fonctionnera quand même mais ne remontera aucune donnée à Winlog.  
 
 Ensuite, il convient d'ajuster les droits sur certains fichiers dans le répertoire `admin/ping/` :  
