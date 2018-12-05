@@ -22,7 +22,7 @@ sans quoi le démon ping fonctionnera quand même mais ne remontera aucune donn�
 
 ### Droits
 Il convient ensuite d'ajuster les droits sur certains fichiers dans le répertoire `admin/ping/` :  
-* les fichiers `liste_ip.txt`, 'liste_ping.txt` et `ping_error.log` doivent être accessibles en lecture/écriture à l'utilisateur apache/php (www-data sur les systèmes Ubuntu par exemple).  
+* les fichiers `liste_ip.txt`, `liste_ping.txt` et `ping_error.log` doivent être accessibles en lecture/écriture à l'utilisateur apache/php (www-data sur les systèmes Ubuntu par exemple).  
 * le fichier `winlog_ping.conf` doit être accessible en lecture seule à cet utilisateur.  
 * les fichiers `winlog_ping.sh`, `winlog_start_ping.sh` et `winlog_stop_ping.sh` doivent être exécutables par cet utilisateur.  
 
