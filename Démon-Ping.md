@@ -9,6 +9,15 @@ Red Hat / Centos
 ```bash
 sudo yum install fping
 ```
+Avant d'aller plus loin, il nécessaire de s'assurer que le serveur Winlog peut pinguer les machines qu'il surveille.
+```bash
+fping adresse_ip_d_une_machine_du_parc
+```
+Si aucune réponse n'est obtenue, il faut s'assurer par exemple : 
+* que le protocole ICMP est bien autorisé sur le réseau du serveur Winlog vers les machines du parc,
+* que l'antivirus ou le pare-feu de la machine interrogée ne bloque pas le ping,
+sans quoi le démon ping fonctionnera quand même mais ne remontera aucune donnée à Winlog.  
+
 Ensuite, il convient d'ajuster les droits sur certains fichiers dans le répertoire `admin/ping/` :  
 * les fichiers `liste_ip.txt`, 'liste_ping.txt` et `ping_error.log` doivent être accessibles en lecture/écriture à l'utilisateur apache/php (www-data sur les systèmes Ubuntu par exemple).  
 * le fichier `winlog_ping.conf` doit être accessible en lecture seule à cet utilisateur.  
