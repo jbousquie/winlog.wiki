@@ -1,5 +1,6 @@
 Cette fonctionnalité permet à Winlog de démarrer un démon qui va pinguer en boucle toutes les machines connues et remonter les résultats en base de données.  
 
+### Installation
 Il est nécessaire au préalable d'installer l'utilitaire *fping* sur le serveur Winlog.  
 Debian / Ubuntu
 ```bash
@@ -19,11 +20,13 @@ Si aucune réponse n'est obtenue, il faut s'assurer par exemple :
 
 sans quoi le démon ping fonctionnera quand même mais ne remontera aucune donnée à Winlog.  
 
+### Droits
 Il convient ensuite d'ajuster les droits sur certains fichiers dans le répertoire `admin/ping/` :  
 * les fichiers `liste_ip.txt`, 'liste_ping.txt` et `ping_error.log` doivent être accessibles en lecture/écriture à l'utilisateur apache/php (www-data sur les systèmes Ubuntu par exemple).  
 * le fichier `winlog_ping.conf` doit être accessible en lecture seule à cet utilisateur.  
 * les fichiers `winlog_ping.sh` et `winlog_start_ping.sh` doivent être exécutables par cet utilisateur.  
 
+### Configuration
 Enfin, il suffit d'éditer le fichier `winlog_admin_conf.php` pour paramétrer le ping.  
 Il est probable qu'il n'y ait rien à faire si les réglages par défaut conviennent (voir en bas de page, l'intégralité du fichier).  
 Les valeurs à vérifier ou à modifier sont essentiellement celles-ci :  
@@ -47,6 +50,7 @@ Au bout de quel délai la couleur des machines n'ayant pas encore répondu à au
 // seuil de temps en secondes avant changement de couleur du statut "pinguée" d'une machine 
 $seuil_couleur_ping = 120;
 ```
+### Utilisation 
 À chaque clic sur le menu `Ajout/mise à jour de machines ou de salles` de la section Gestion du menu principal de la console d'administration, l'ensemble des adresses IP déjà collectées par Winlog sont transmises au démon ping et celui-ci est relancé.  
 
 À partir de ce moment, les machines des plans de salles qui ont répondu au ping depuis un délai inférieur à `$seuil_couleur_ping` prennent une couleur verte si aucune connexion Windows n'est en cours.   
