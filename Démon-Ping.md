@@ -49,7 +49,8 @@ Au bout de quel délai la couleur des machines n'ayant pas encore répondu à au
 // seuil de temps en secondes avant changement de couleur du statut "pinguée" d'une machine 
 $seuil_couleur_ping = 120;
 ```
-### Utilisation 
+### Utilisation  
+#### Démarrage du démon
 À chaque clic sur le menu `Ajout/mise à jour de machines ou de salles` de la section Gestion du menu principal de la console d'administration, l'ensemble des adresses IP déjà collectées par Winlog sont transmises au démon ping et celui-ci est relancé.  
 
 À partir de ce moment, les machines des plans de salles qui ont répondu au ping depuis un délai inférieur à `$seuil_couleur_ping` prennent une couleur verte si aucune connexion Windows n'est en cours.   
@@ -60,6 +61,11 @@ Par ailleurs, dans la liste générale des connexions Windows en cours, si une m
 
 Enfin, chaque fois que le pointeur de la souris passe sur un nom de machine, un pop-up indique à la seconde, minute, heure ou jour près , le temps écouté depuis la dernière réponse au ping.  
 ![pingPop](http://jerome.bousquie.fr/winlog/images/winlogPing.png) 
+
+### Arrêt du démon
+À partir du menu général, en cliquant sur le lien `Arrêt ping` de la section Gestion, le démon est explicitement arrêté s'il tournait.  
+
+Note : si le démon est en cours d'exécution, le fait de changer `$mode_ping` de `true` à `false` dans le fichier de configuration `winlog_admin_conf.php` ne l'arrête pas. Il faut le stopper explicitement par le lien `Arrêt ping`.  
 
 
 ### Section complète du ping dans le fichier de configuration `winlog_admin_conf.php` : 
