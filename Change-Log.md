@@ -1,4 +1,4 @@
-## _1.6_
+## 1.6
 * Démon ping : toutes les machines dont les IP sont collectées sont pinguées en boucle. Une information visuelle est reportée dans l'interface Winlog.  
 * Numéros de version de Winlog à 2 chiffres seulement : 1.6 (stable), 1.6.a (alpha), 1.6.b (beta) 
 
