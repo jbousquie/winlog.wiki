@@ -2,7 +2,7 @@
 
 ## 1.6
 * Démon ping : toutes les machines dont les IP sont collectées sont pinguées en boucle. Une information visuelle est reportée dans l'interface Winlog.  
-* Numéros de version de Winlog à 2 chiffres seulement : 1.6 (stable), 1.6.a (alpha), 1.6.b (beta) 
+* Numéros de version de Winlog à 2 chiffres seulement : 1.6 (stable), 1.6.a (alpha), 1.6.b (beta), 1.6.dev (dev en cours)   
 
 ## 1.5.0
 * Fonctionnalité Trombinoscope : affichage optionnel des photos des utilisateurs sur survol à la souris de leur prénom, nom ou username.  
