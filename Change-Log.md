@@ -1,4 +1,5 @@
 ## _1.7.dev_  
+* Log des connexions à la console d'administration  
 
 ## 1.6
 * Démon ping : toutes les machines dont les IP sont collectées sont pinguées en boucle. Une information visuelle est reportée dans l'interface Winlog.  
