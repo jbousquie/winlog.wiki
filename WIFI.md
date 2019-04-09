@@ -78,3 +78,9 @@ Dans `admin/winlog_admin_conf.php` :
 // adresse IP du serveur émettant la requête de log Wifi
 $portal_message_ip = "192.168.10.20";
 ```
+### EDUROAM / Radius
+```bash
+# m h  dom mon dow   command
+*/3 * * * *  /root/radius_notify_winlog.sh
+
+```
