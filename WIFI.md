@@ -83,13 +83,13 @@ $portal_message_ip = "192.168.100.64";
 $radius_server_ip = "";
 ```
 ### EDUROAM / Radius
-Winlog peut aussi, depuis la version 1.7, collecter les connexions EDUROAM depuis le serveur Radius utilisé.  
-Pour ceci, il convient de placer dans le répertoire /root du serveur Radius un script bash de collecte des connexions à partir du fichier de log de freeradius.  
+Winlog peut aussi, depuis la version 1.7, collecter les connexions EDUROAM depuis un serveur Freeradius.  
+Pour ceci, il convient de placer dans le répertoire `/root` du serveur Radius un script bash de collecte des connexions à partir du fichier de log de Freeradius.  
 Ce script nommé `radius_notify_winlog.sh` est disponible dans le répertoire admin/scripts_distants de l'application Winlog. Ne pas oublier de le rendre exécutable : 
 ```bash
 $ chmod +x radius_notify_winlog.sh
 ```
-Et d'ajouter une programmation, par exemple toutes les 3 minutes, du lancement de ce script dans la crontab : 
+Et d'ajouter une programmation, par exemple toutes les 3 minutes, du lancement de ce script dans la crontab de root : 
 ```bash
 $ crontab -e
 
@@ -104,5 +104,5 @@ Enfin, déclarer l'adresse IP du serveur Radius dans la variable `$radius_server
 // $radius_server_ip est l'adresse du serveur radius utilisé par Eduroam
 // Mettre une chaîne vide si le serveur concerné est absent
 $portal_message_ip = "192.168.100.64";
-$radius_server_ip = "192.168.100.64";
+$radius_server_ip = "192.168.100.67";
 ```
