@@ -2,11 +2,11 @@
 
 Bien que les connexions WIFI n'aient rien à voir avec les connexions Windows du domaine Active Directory, Winlog peut suivre les connexions WIFI en cours.  
 
+### Principe pour une utilisation avec un portail captif
 Le principe de collecte des sessions WIFI ouvertes ressemble à celui de collecte des sessions Windows.  
 En effet, quand un utilisateur se connecte au portail Web d'authentification WIFI celui va émettre une requête POST http vers le frontal `http://server.winlog/wifi/`.   
 Le script `index.php` situé à cet emplacement se charge alors de récupérer les informations de connexion (`username`, mais aussi adresse `IP`, `user-agent`) dès que l'authentification est validée.  
 
-### Principe
 #### Formulaire de login du portail captif
 Sur le formulaire d'authentification du portail captif, on ajoute la création d'un cookie stockant le `username` sous le domaine global de l'établissement (ex : `iut-rodez.fr`) juste avant l'envoi du formulaire au serveur d'authentification.   
 Ce cookie a une durée de vie très courte (1 minute) et est détruit à chaque passage sur la page.  
@@ -71,16 +71,38 @@ $url_winlog = "http://winlog.iut.rdz/wifi/";
 
 #### Serveur Winlog
 Le serveur Winlog est par défaut prêt à recevoir les requêtes et les stocker dans la base.  
-Vous devez néanmoins autoriser l'adresse IP du serveur Web présentant la page de notification, qui se comporte alors comme un client Web du point du vue de Winlog.  
+Vous devez néanmoins autoriser l'adresse IP du serveur Web présentant la page de notification (variable `$portal_message_ip`), qui se comporte alors comme un client Web du point du vue de Winlog.  
 Dans `admin/winlog_admin_conf.php` :  
 ```php
 // WIFI
 // adresse IP du serveur émettant la requête de log Wifi
-$portal_message_ip = "192.168.10.20";
+// $portal_message_ip est l'adresse du serveur présentant le message d'accueil du portail captif d'authentification Wifi
+// $radius_server_ip est l'adresse du serveur radius utilisé par Eduroam
+// Mettre une chaîne vide si le serveur concerné est absent
+$portal_message_ip = "192.168.100.64";
+$radius_server_ip = "";
 ```
 ### EDUROAM / Radius
+Winlog peut aussi, depuis la version 1.7, collecter les connexions EDUROAM depuis le serveur Radius utilisé.  
+Pour ceci, il convient de placer dans le répertoire /root du serveur Radius un script bash de collecte des connexions à partir du fichier de log de freeradius.  
+Ce script nommé `radius_notify_winlog.sh` est disponible dans le répertoire admin/scripts_distants de l'application Winlog. Ne pas oublier de le rendre exécutable : 
 ```bash
+$ chmod +x radius_notify_winlog.sh
+```
+Et d'ajouter une programmation, par exemple toutes les 3 minutes, du lancement de ce script dans la crontab : 
+```bash
+$ crontab -e
+
 # m h  dom mon dow   command
 */3 * * * *  /root/radius_notify_winlog.sh
-
+```
+Enfin, déclarer l'adresse IP du serveur Radius dans la variable `$radius_server_ip` : 
+```php
+// WIFI
+// adresse IP du serveur émettant la requête de log Wifi
+// $portal_message_ip est l'adresse du serveur présentant le message d'accueil du portail captif d'authentification Wifi
+// $radius_server_ip est l'adresse du serveur radius utilisé par Eduroam
+// Mettre une chaîne vide si le serveur concerné est absent
+$portal_message_ip = "192.168.100.64";
+$radius_server_ip = "192.168.100.64";
 ```
