@@ -106,3 +106,10 @@ Enfin, déclarer l'adresse IP du serveur Radius dans la variable `$radius_server
 $portal_message_ip = "192.168.100.64";
 $radius_server_ip = "192.168.100.67";
 ```
+NOTE : ce script bash utilise wget qui est normalement fourni avec la distribution Linux.  
+Il faut éditer ce script et saisir l'URL de collecte des connexions Wifi sur le serveur Winlog.
+```bash
+$ nano radius_notify_winlog.sh
+
+winlogURL=http://winlog.iut.rdz/wifi/index.php
+```
