@@ -1,5 +1,6 @@
-## _1.7.dev_  
+## 1.7  
 * Log des connexions à la console d'administration  
+* Intégration du log radius pour suivre les connexions Wifi Eduroam
 
 ## 1.6
 * Démon ping : toutes les machines dont les IP sont collectées sont pinguées en boucle. Une information visuelle est reportée dans l'interface Winlog.  
